@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#f6f4ef">
+<meta name="theme-color" content="#1b8fe0">
 <meta name="format-detection" content="telephone=no">
-<title>有明アリーナ 特設ブース｜東京理科大学 × 日刊工業新聞社 × 東京ユナイテッドバスケットボールクラブ</title>
-<meta name="description" content="2027年1月24日（日）、TUBCホームゲーム（有明アリーナ）に特設ブースが登場。新聞クイズ、記念号外フォト、スクイーズ作りコーナー。">
-<meta property="og:title" content="有明アリーナ 特設ブース｜1月24日（日）TUBCホームゲーム">
-<meta property="og:description" content="新聞クイズ・記念号外フォト・スクイーズ作りコーナー。東京理科大学 × 日刊工業新聞社 × TUBC">
+<title>科学のワクワク体験｜TUBCホームゲーム特別企画（1月24日・有明アリーナ）</title>
+<meta name="description" content="学んで、作って、思い出に残そう！ 2027年1月24日（日）TUBCホームゲーム（有明アリーナ）で、クイズでダンク！・記念号外フォト・スクイーズ作りコーナー。体験参加無料。東京理科大学 × 日刊工業新聞社 × 東京ユナイテッドバスケットボールクラブ">
+<meta property="og:title" content="科学のワクワク体験｜1月24日（日）TUBCホームゲーム特別企画">
+<meta property="og:description" content="クイズでダンク！・記念号外フォト・スクイーズ作りコーナー。体験参加無料。東京理科大学 × 日刊工業新聞社 × TUBC">
 <meta property="og:type" content="website">
 <!-- Google アナリティクス（アクセス数・訪れた人数・滞在時間などを数える。測定 ID：G-N94FGC437Q） -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-N94FGC437Q"></script>
@@ -20,218 +20,287 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;800&family=Barlow+Condensed:ital,wght@0,600;0,700;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&display=swap" rel="stylesheet">
 <style>
 /* このファイルの中身だけを書き換えて更新する（アドレス・QRコードはそのまま）。
-   画面の幅で自動的にレイアウトが変わる：〜759px＝スマホ（縦 1 列）／760px〜＝パソコン（段組み） */
+   色と文字は横断幕・チラシに合わせている。画面の幅で自動的にレイアウトが変わる：〜759px＝スマホ／760px〜＝パソコン */
 :root {
-  --paper: #f6f4ef; --paper2: #efece4; --ink: #16161a; --ink2: #55545c; --rule: #16161a; --hair: #d8d4c8;
-  --blue: #1d9fd8; --blue-ink: #0b6fa0; --red: #c8102e;
-  --serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif;
+  --navy: #12306b; --blue: #1b8fe0; --sky: #d9f0ff; --sky2: #bfe5ff;
+  --red: #e5133a; --orange: #ff6a13; --yellow: #ffd60a; --cream: #fffdf6;
+  --q: #2a9be6; --q-bg: #e3f3ff;          /* クイズでダンク！：青 */
+  --s: #ef4f8b; --s-bg: #ffe8f0;          /* スクイーズ作りコーナー：ピンク */
+  --p: #2fae6a; --p-bg: #e5f7ea;          /* 記念号外フォト：緑 */
+  --ink: #1c2540; --sub: #55607a;
+  --round: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
   --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
-  --num: "Barlow Condensed", "Arial Narrow", var(--sans);
   --ease: cubic-bezier(.2,.8,.2,1);
-  --pad: 20px;
+  --pad: 18px;
 }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 64px; }
-body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.8 var(--sans); letter-spacing: .02em; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; scroll-padding-top: 58px; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 16px/1.8 var(--sans); letter-spacing: .02em; }
 a { color: inherit; }
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 var(--pad); }
+.wrap { max-width: 1040px; margin: 0 auto; padding: 0 var(--pad); }
+.r { font-family: var(--round); font-weight: 900; }
 
-/* ---- いちばん上の帯（新聞の題字まわりのイメージ） */
-.strip { border-bottom: 1px solid var(--rule); font-size: 12px; color: var(--ink2); }
-.strip .wrap { display: flex; justify-content: space-between; gap: 12px; padding-top: 10px; padding-bottom: 8px; padding-top: calc(10px + env(safe-area-inset-top, 0px)); }
-.strip b { color: var(--ink); font-weight: 600; }
-.strip .pc { display: none; }
-.strip .wrap > span:first-child { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-
-/* ---- 追いかけてくる目次 */
-.toc { position: sticky; top: 0; z-index: 20; background: rgba(246,244,239,.92); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-bottom: 1px solid var(--hair); }
-.toc .wrap { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+/* ---- 目次（スクロールしてもついてくる） */
+.toc { position: sticky; top: 0; z-index: 20; background: var(--navy); color: #fff; }
+.toc .wrap { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-top: 7px; padding-bottom: 7px; }
 .toc .wrap::-webkit-scrollbar { display: none; }
-.toc a { flex: 0 0 auto; text-decoration: none; font-size: 13.5px; font-weight: 600; padding: 13px 0 11px; color: var(--ink2); border-bottom: 2px solid transparent; transition: color .2s, border-color .3s var(--ease); }
-.toc a.on { color: var(--ink); border-color: var(--ink); }
+.toc a { flex: 0 0 auto; text-decoration: none; font-size: 13px; font-weight: 700; padding: 5px 12px; border-radius: 999px; color: rgba(255,255,255,.78); transition: background .25s, color .25s; }
+.toc a.on { background: var(--yellow); color: var(--navy); }
 
-/* ---- 見出し（一面） */
-.front { padding: 34px 0 30px; border-bottom: 3px double var(--rule); }
-.kicker { display: inline-block; font-size: 12px; font-weight: 700; letter-spacing: .12em; color: #fff; background: var(--red); padding: 3px 10px 2px; margin-bottom: 14px; }
-h1 { font-family: var(--serif); font-weight: 800; font-size: clamp(26px, 8.2vw, 52px); line-height: 1.22; letter-spacing: .02em; margin: 0 0 16px; }
+/* ---- 一番上（横断幕のイメージ） */
+.hero { position: relative; overflow: hidden; color: var(--navy);
+  background:
+    repeating-conic-gradient(from 0deg at 50% 120%, rgba(255,255,255,.55) 0deg 6deg, rgba(255,255,255,0) 6deg 14deg),
+    linear-gradient(180deg, #8fd3ff 0%, #c9ecff 55%, #eaf7ff 100%); }
+.hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 34px; background: var(--cream);
+  -webkit-mask: radial-gradient(28px 22px at 50% 100%, #000 98%, transparent) 0 100% / 56px 34px repeat-x;
+          mask: radial-gradient(28px 22px at 50% 100%, #000 98%, transparent) 0 100% / 56px 34px repeat-x; }
+.hero .wrap { position: relative; z-index: 1; text-align: center; padding-top: calc(22px + env(safe-area-inset-top, 0px)); padding-bottom: 52px; }
+.partners { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 4px 10px; background: #fff; border-radius: 999px; padding: 6px 16px; font-size: 12.5px; font-weight: 700; color: var(--navy); box-shadow: 0 2px 0 rgba(18,48,107,.12); }
+.partners i { font-style: normal; color: var(--sub); }
+.ribbon { position: relative; display: inline-block; margin: 26px auto 6px; padding: 8px 26px 9px; color: #fff; background: var(--red);
+  font-size: clamp(16px, 4.6vw, 26px); letter-spacing: .04em; transform: rotate(-2deg);
+  clip-path: polygon(0 0, 100% 0, 97% 50%, 100% 100%, 0 100%, 3% 50%); }
+h1 { margin: 6px 0 0; line-height: 1.12; font-size: clamp(46px, 14vw, 104px); letter-spacing: .02em; color: var(--navy);
+  text-shadow: 3px 3px 0 #fff, -3px 3px 0 #fff, 3px -3px 0 #fff, -3px -3px 0 #fff, 0 6px 0 rgba(18,48,107,.16); }
+h1 .wk { color: var(--red); background: linear-gradient(180deg, #ff3b4f 10%, #ff6a13 90%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  text-shadow: none; filter: drop-shadow(3px 3px 0 #fff) drop-shadow(-3px -3px 0 #fff) drop-shadow(0 5px 0 rgba(18,48,107,.16)); }
 h1 .ln { display: block; white-space: nowrap; }
+.swash { display: block; width: min(560px, 82%); height: 18px; margin: 4px auto 0; }
+.swash path { stroke-dasharray: 700; stroke-dashoffset: 700; animation: draw 1.1s .35s var(--ease) forwards; }
+@keyframes draw { to { stroke-dashoffset: 0; } }
+.hero .lead { max-width: 34em; margin: 16px auto 0; font-size: 15px; font-weight: 600; color: var(--navy); }
+.free { display: inline-block; margin-top: 18px; background: var(--yellow); color: var(--navy); border: 3px solid var(--navy); border-radius: 999px; padding: 4px 22px 5px; font-size: 20px; box-shadow: 0 4px 0 var(--navy); }
+
+/* ---- 日時の帯（チラシ下の紺色の帯） */
+.when { background: var(--navy); color: #fff; border-radius: 22px; padding: 20px 22px; margin: -10px 0 0; position: relative; z-index: 2;
+  display: grid; gap: 14px; box-shadow: 0 6px 0 rgba(18,48,107,.18); }
+.when .date { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.when .y { font-size: 18px; }
+.when .md { font-size: 54px; line-height: 1; }
+.when .dw { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #fff; color: var(--red); font-size: 18px; transform: translateY(-6px); }
+.when dl { margin: 0; display: grid; gap: 2px; font-size: 14.5px; }
+.when dl div { display: flex; gap: 12px; }
+.when dt { flex: 0 0 3.2em; color: rgba(255,255,255,.7); }
+.when dd { margin: 0; font-weight: 700; }
 .ib { display: inline-block; }
-h1 small { display: block; font-size: .42em; font-weight: 600; letter-spacing: .06em; margin-top: 10px; color: var(--ink2); }
-.front .lead { font-size: 15.5px; color: var(--ink2); max-width: 34em; margin: 0; }
+.when .sp { align-self: center; justify-self: start; border: 2px solid var(--yellow); color: var(--yellow); border-radius: 14px; padding: 6px 14px; font-size: 16px; line-height: 1.4; text-align: center; }
 
-/* 日時（TUBC の試合ページの数字の見せ方に合わせる） */
-.when { display: grid; gap: 18px; margin: 26px 0 0; padding: 20px 0 0; border-top: 1px solid var(--rule); }
-.date { display: flex; align-items: baseline; gap: 10px; font-family: var(--num); line-height: .9; }
-.date .d { font-size: 64px; font-weight: 700; letter-spacing: -.01em; }
-.date .w { font-size: 22px; font-weight: 700; font-style: italic; color: var(--blue); }
-.facts { display: grid; gap: 4px; font-size: 14.5px; }
-.facts div { display: flex; gap: 12px; }
-.facts dt { flex: 0 0 4.5em; color: var(--ink2); }
-.facts dd { margin: 0; font-weight: 600; }
-
-/* ---- 入場のご案内（チケット） */
-.ticket { margin: 26px 0 0; border: 1px solid var(--rule); background: #fff; display: grid; }
+/* ---- チケットの案内 */
+.ticket { margin: 22px 0 0; background: #fff; border: 3px solid var(--navy); border-radius: 20px; overflow: hidden; display: grid; }
 .ticket .t { padding: 16px 18px; }
-.ticket h2 { font-size: 16px; margin: 0 0 4px; font-weight: 700; }
-.ticket p { margin: 0; font-size: 14px; color: var(--ink2); }
-.ticket .game { font-size: 13px; margin-top: 8px; color: var(--ink); }
-.btn { display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 15px;
-  background: var(--ink); color: #fff; padding: 15px 18px; transition: background .2s, transform .2s var(--ease); }
-.btn:hover { background: var(--blue-ink); }
-.btn:active { transform: scale(.985); }
-.btn svg { width: 16px; height: 16px; transition: transform .3s var(--ease); }
+.ticket h2 { font-size: 17px; margin: 0 0 4px; }
+.ticket p { margin: 0; font-size: 14px; color: var(--sub); }
+.ticket .game { margin-top: 8px; color: var(--ink); font-size: 13px; }
+.btn { display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; font-size: 16px; color: var(--navy); background: var(--yellow);
+  padding: 14px 18px; border-top: 3px solid var(--navy); transition: background .2s, transform .2s var(--ease); }
+.btn:hover { background: #ffe14d; }
+.btn:active { transform: translateY(2px); }
+.btn svg { width: 18px; height: 18px; transition: transform .3s var(--ease); }
 .btn:hover svg { transform: translateX(3px); }
 
-/* ---- 各段（セクション） */
-.sec { padding: 40px 0 8px; }
-.sechead { display: flex; align-items: baseline; gap: 14px; border-bottom: 1px solid var(--rule); padding-bottom: 10px; margin-bottom: 22px; }
-.sechead .no { font-family: var(--num); font-weight: 700; font-size: 30px; line-height: 1; color: var(--blue); }
-.sechead h2 { font-family: var(--serif); font-weight: 800; font-size: 24px; margin: 0; letter-spacing: .04em; }
+/* ---- 見出し */
+.sec { padding: 44px 0 6px; }
+.sechead { text-align: center; margin-bottom: 22px; }
+.sechead h2 { display: inline-block; margin: 0; background: var(--navy); color: #fff; border-radius: 999px; padding: 6px 24px 7px; font-size: clamp(20px, 5.4vw, 26px); letter-spacing: .06em; }
+.sechead p { margin: 10px 0 0; color: var(--sub); font-size: 14px; }
 
-/* 3 つのコーナー：スマホは縦に、パソコンは新聞の段のように 3 列 */
-.corners { display: grid; gap: 0; }
-.corner { padding: 4px 0 26px; }
-.corner + .corner { border-top: 1px solid var(--hair); padding-top: 22px; }
-.corner .lbl { display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; color: var(--ink2); letter-spacing: .06em; margin-bottom: 6px; }
-.corner .lbl i { font-style: normal; font-family: var(--num); font-size: 15px; color: var(--ink); }
-.corner h3 { font-family: var(--serif); font-weight: 800; font-size: 22px; line-height: 1.4; margin: 0 0 8px; }
-.corner p { margin: 0; font-size: 15px; color: var(--ink2); }
-.corner .who { display: inline-block; font-size: 12px; font-weight: 700; border: 1px solid var(--ink); padding: 1px 8px; margin: 10px 6px 0 0; }
-.pending { display: inline-block; font-size: 12px; font-weight: 600; color: var(--ink2); border: 1px dashed var(--ink2); padding: 1px 8px; margin-top: 10px; }
-.corner .more { display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 14px; font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--ink); padding-bottom: 1px; }
+/* ---- 3つのコーナー（チラシの3色のパネル） */
+.corners { display: grid; gap: 18px; }
+.corner { position: relative; border-radius: 26px; padding: 22px 20px 22px; background: var(--bg); border: 3px solid var(--navy); box-shadow: 0 6px 0 var(--navy);
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease); }
+.corner:active { transform: translateY(4px); box-shadow: 0 2px 0 var(--navy); }
+.corner.q { --bg: var(--q-bg); --c: var(--q); } .corner.s { --bg: var(--s-bg); --c: var(--s); } .corner.p { --bg: var(--p-bg); --c: var(--p); }
+.corner .name { display: inline-block; background: var(--navy); color: #fff; border-radius: 16px; padding: 4px 16px 5px; font-size: 22px; line-height: 1.35; }
+.corner .ic { float: right; width: 84px; height: 84px; margin: -4px -2px 4px 10px; }
+.corner .catch { font-size: 18px; color: var(--navy); margin: 12px 0 6px; line-height: 1.5; }
+.corner p { margin: 0; font-size: 14.5px; color: var(--sub); clear: none; }
+.corner .tags { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 6px; }
+.tag { font-size: 12.5px; font-weight: 700; padding: 2px 10px; border-radius: 999px; background: #fff; border: 2px solid var(--c); color: var(--navy); }
+.tag.hot { background: var(--red); border-color: var(--red); color: #fff; }
+.corner .more { display: inline-flex; gap: 6px; margin-top: 12px; font-size: 14px; font-weight: 700; color: var(--navy); text-decoration: none; border-bottom: 2px solid var(--c); }
 
-/* 流れ（手順） */
-.flow { display: grid; gap: 28px; }
+/* ---- 参加の流れ */
+.flow { display: grid; gap: 22px; }
+.flowbox { background: #fff; border-radius: 22px; padding: 18px 18px 8px; border: 2px solid var(--sky2); }
+.flowbox h3 { margin: 0 0 6px; font-size: 19px; color: var(--navy); display: flex; align-items: center; gap: 8px; }
+.flowbox h3::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--c); }
+.flowbox.p { --c: var(--p); } .flowbox.s { --c: var(--s); }
 .steps { list-style: none; margin: 0; padding: 0; counter-reset: s; }
-.steps li { counter-increment: s; display: grid; grid-template-columns: 38px 1fr; gap: 4px 12px; padding: 14px 0; border-top: 1px solid var(--hair); }
-.steps li:last-child { border-bottom: 1px solid var(--hair); }
-.steps li::before { content: counter(s, decimal-leading-zero); font-family: var(--num); font-weight: 700; font-size: 22px; line-height: 1.2; color: var(--blue); grid-row: span 2; }
-.steps b { font-size: 15.5px; }
-.steps span { font-size: 14px; color: var(--ink2); grid-column: 2; }
-.flow h3 { font-family: var(--serif); font-size: 18px; margin: 0 0 6px; }
-.flow .note { font-size: 13px; color: var(--ink2); margin: 10px 0 0; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 40px 1fr; gap: 2px 12px; padding: 12px 0; }
+.steps li + li { border-top: 2px dotted var(--sky2); }
+.steps li::before { content: counter(s); grid-row: span 2; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--c); color: #fff; font-family: var(--round); font-weight: 900; font-size: 17px; }
+.steps b { font-size: 15.5px; color: var(--navy); }
+.steps span { font-size: 14px; color: var(--sub); grid-column: 2; }
+.flowbox .note { font-size: 13px; color: var(--sub); margin: 4px 0 12px; }
 
+/* 会場マップ */
+.mapbox { background: #fff; border: 3px solid var(--navy); border-radius: 22px; padding: 16px 14px 14px; max-width: 560px; margin: 0 auto; text-align: center; }
+.mapbox svg { width: 100%; height: auto; display: block; }
+.mapbox .pin { transform-origin: 317px 166px; animation: bob 1.8s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-5px); } }
+.maplink { display: inline-block; margin-top: 10px; font-weight: 700; font-size: 14px; color: var(--blue); text-decoration: none; border-bottom: 2px solid var(--sky2); }
 /* お知らせ */
-.news { border: 1px dashed var(--ink2); padding: 22px; text-align: center; color: var(--ink2); font-size: 14px; }
-.news b { display: block; font-family: var(--num); font-size: 26px; letter-spacing: .06em; color: var(--ink); font-weight: 700; margin-bottom: 4px; }
+.news { background: #fff; border: 3px dashed var(--sky2); border-radius: 22px; padding: 24px; text-align: center; color: var(--sub); font-size: 14px; }
+.news b { display: block; font-size: 26px; letter-spacing: .08em; color: var(--blue); margin-bottom: 2px; }
 
 /* よくある質問 */
-.faq details { border-top: 1px solid var(--hair); }
-.faq details:last-child { border-bottom: 1px solid var(--hair); }
-.faq summary { list-style: none; cursor: pointer; padding: 15px 36px 15px 0; position: relative; font-weight: 700; font-size: 15.5px; }
+.faq { background: #fff; border-radius: 22px; padding: 4px 18px; border: 2px solid var(--sky2); }
+.faq details + details { border-top: 2px dotted var(--sky2); }
+.faq summary { list-style: none; cursor: pointer; padding: 15px 38px 15px 0; position: relative; font-weight: 700; font-size: 15.5px; color: var(--navy); }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::before, .faq summary::after { content: ""; position: absolute; right: 6px; top: 50%; width: 13px; height: 1.5px; background: var(--ink); transition: transform .35s var(--ease); }
-.faq summary::after { transform: rotate(90deg); }
-.faq details[open] summary::after { transform: rotate(0); }
+.faq summary::before { content: "Q"; font-family: var(--round); font-weight: 900; color: var(--blue); margin-right: 8px; }
+.faq summary::after { content: "+"; position: absolute; right: 2px; top: 50%; width: 26px; height: 26px; margin-top: -13px; border-radius: 50%; background: var(--sky);
+  color: var(--navy); font-weight: 900; text-align: center; line-height: 26px; transition: transform .35s var(--ease); }
+.faq details[open] summary::after { transform: rotate(45deg); }
 .faq .ans { overflow: hidden; }
-.faq .ans > div { padding: 0 0 16px; font-size: 14.5px; color: var(--ink2); }
-.faq .ans a { color: var(--blue-ink); }
+.faq .ans > div { padding: 0 0 16px; font-size: 14.5px; color: var(--sub); }
+.faq .ans a { color: var(--blue); }
 
-footer { margin-top: 48px; border-top: 3px double var(--rule); padding: 22px 0 calc(40px + env(safe-area-inset-bottom, 0px)); font-size: 13px; color: var(--ink2); }
-footer dl { margin: 0 0 12px; display: grid; gap: 2px; }
-footer dt { display: inline; font-weight: 700; color: var(--ink); margin-right: 8px; }
+footer { margin-top: 54px; background: var(--navy); color: rgba(255,255,255,.82); font-size: 13px; }
+footer .wrap { padding-top: 26px; padding-bottom: calc(36px + env(safe-area-inset-bottom, 0px)); }
+footer .ttl { color: #fff; font-size: 18px; margin-bottom: 10px; }
+footer dl { margin: 0 0 14px; display: grid; gap: 2px; }
+footer dt { display: inline; font-weight: 700; color: #fff; margin-right: 8px; }
 footer dd { display: inline; margin: 0; }
+footer a { color: #fff; }
+footer .small { font-size: 12px; color: rgba(255,255,255,.65); }
 
-/* スクロールで出てくる（控えめに） */
-.rv { opacity: 0; transform: translateY(14px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+/* スクロールで出てくる */
+.rv { opacity: 0; transform: translateY(16px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
 .rv.in { opacity: 1; transform: none; }
 
 /* ---- パソコン（幅 760px 以上） */
 @media (min-width: 760px) {
-  :root { --pad: 40px; }
-  html { scroll-padding-top: 70px; }
-  .front { padding: 56px 0 44px; display: grid; grid-template-columns: 1.35fr 1fr; gap: 0 56px; align-items: end; }
-  .front .head { grid-column: 1; }
-  .front .side { grid-column: 2; }
-  .when { margin-top: 0; border-top: 0; padding-top: 0; border-left: 1px solid var(--rule); padding-left: 32px; }
-  .date .d { font-size: 88px; }
-  .strip .pc { display: inline; }
-  .ticket { grid-template-columns: 1fr auto; align-items: stretch; }
-  .ticket .btn { padding: 0 28px; }
-  .corners { grid-template-columns: repeat(3, 1fr); }
-  .corner { padding: 0 26px 10px; }
-  .corner:first-child { padding-left: 0; }
-  .corner:last-child { padding-right: 0; }
-  .corner + .corner { border-top: 0; border-left: 1px solid var(--hair); padding-top: 0; }
-  .flow { grid-template-columns: 1fr 1fr; gap: 48px; }
-  .faq { columns: 1; max-width: 760px; }
-  .sechead h2 { font-size: 28px; }
+  :root { --pad: 36px; }
+  .hero .wrap { padding-bottom: 70px; }
+  .when { grid-template-columns: auto 1fr auto; align-items: center; gap: 28px; padding: 22px 30px; }
+  .when .md { font-size: 64px; }
+  .ticket { grid-template-columns: 1fr auto; }
+  .ticket .btn { border-top: 0; border-left: 3px solid var(--navy); padding: 0 28px; }
+  .corners { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+  .corner .ic { float: none; display: block; width: 96px; height: 96px; margin: 14px 0 0; }
+  .corner .name { font-size: 19px; white-space: nowrap; }
+  .flow { grid-template-columns: 1fr 1fr; }
+  .faq { max-width: 780px; margin: 0 auto; }
+  .corner:hover { transform: translateY(-3px); box-shadow: 0 9px 0 var(--navy); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .rv { opacity: 1; transform: none; }
+  .swash path { stroke-dashoffset: 0; }
   html { scroll-behavior: auto; }
 }
 </style>
 </head>
 <body>
 
-<div class="strip"><div class="wrap"><span><b>東京理科大学</b> × 日刊工業新聞社 × TUBC</span><span class="pc">特設ブースのご案内</span></div></div>
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="partners"><span>東京ユナイテッドバスケットボールクラブ</span><i>×</i><span>東京理科大学</span><i>×</i><span>日刊工業新聞社</span></div>
+    <div><span class="ribbon r">学んで、作って、思い出に残そう！</span></div>
+    <h1 class="r"><span class="ln">科学の</span><span class="ln"><span class="wk">ワクワク</span>体験</span></h1>
+    <svg class="swash" viewBox="0 0 560 18" preserveAspectRatio="none" aria-hidden="true"><path d="M6 12 C 140 3, 300 4, 554 9" fill="none" stroke="#ffd60a" stroke-width="10" stroke-linecap="round"/></svg>
+    <p class="lead">TUBCホームゲームの会場に、クイズ・写真・工作の3つの体験コーナーが登場！ 東京理科大学の学生が、日刊工業新聞社、東京ユナイテッドバスケットボールクラブと一緒にお届けします。</p>
+    <span class="free r">体験参加無料</span>
+  </div>
+</header>
 
 <nav class="toc" aria-label="目次"><div class="wrap">
-  <a href="#about">概要</a><a href="#corners">3つのコーナー</a><a href="#flow">参加の流れ</a><a href="#news">お知らせ</a><a href="#faq">よくある質問</a>
+  <a href="#about">日時</a><a href="#map">場所</a><a href="#corners">3つの体験</a><a href="#flow">参加の流れ</a><a href="#news">お知らせ</a><a href="#faq">よくある質問</a>
 </div></nav>
 
 <main class="wrap">
-  <header class="front" id="about">
-    <div class="head">
-      <span class="kicker rv">1.24 有明アリーナ</span>
-      <h1 class="rv"><span class="ln">TUBCホームゲームに</span><span class="ln">特設ブースが登場</span><small><span class="ib">新聞クイズ・</span><span class="ib">記念号外フォト・</span><span class="ib">スクイーズ作りコーナー</span></small></h1>
-      <p class="lead rv">東京理科大学の学生が、日刊工業新聞社、東京ユナイテッドバスケットボールクラブと一緒に開くブースです。新聞とものづくりの楽しさを、ご家族で体験してください。</p>
+  <section id="about">
+    <div class="when rv">
+      <div class="date r"><span class="y">2027年</span><span class="md">1/24</span><span class="dw">日</span></div>
+      <dl>
+        <div><dt>時間</dt><dd>12:00〜16:40ころ（ハーフタイム終了まで）</dd></div>
+        <div><dt>場所</dt><dd>有明アリーナ 2階 <span class="ib">Cブロック側コンコース</span><span class="ib">（ゲート4とゲート7の間）</span></dd></div>
+        <div><dt>試合</dt><dd><span class="ib">東京ユナイテッドBC</span> vs <span class="ib">金沢サムライズ</span></dd></div>
+      </dl>
+      <div class="sp r">TUBCホームゲーム<br>特別企画！</div>
     </div>
-    <div class="side">
-      <div class="when rv">
-        <div class="date"><span class="d">01.24</span><span class="w">SUN</span></div>
-        <dl class="facts">
-          <div><dt>時間</dt><dd>12:00〜（ハーフタイム終了まで）</dd></div>
-          <div><dt>会場</dt><dd>有明アリーナ</dd></div>
-          <div><dt>試合</dt><dd><span class="ib">東京ユナイテッドBC</span> vs <span class="ib">金沢サムライズ</span></dd></div>
-        </dl>
-      </div>
-    </div>
-  </header>
 
-  <div class="ticket rv">
-    <div class="t">
-      <h2>ブースへの入場には、試合のチケットが必要です</h2>
-      <p>ブースは有明アリーナの中にあります。当日の試合のチケットをお持ちの方がご参加いただけます。</p>
-      <p class="game">B.LEAGUE ONE 2026-27 第19節　1月24日（日）開場 12:00／試合開始 16:05</p>
+    <div class="ticket rv">
+      <div class="t">
+        <h2 class="r">会場への入場には、試合のチケットが必要です</h2>
+        <p>体験コーナーは有明アリーナの中（2階 Cブロック側のコンコース）にあります。体験への参加は無料ですが、当日の試合のチケットが必要です。</p>
+        <p class="game">B.LEAGUE ONE 2026-27 第19節　1月24日（日）開場 12:00／試合開始 16:05</p>
+      </div>
+      <a class="btn r" href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">試合情報・チケット（TUBC公式）<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
     </div>
-    <a class="btn" href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">試合情報・チケット（TUBC公式）<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
-  </div>
+  </section>
+
+  <section class="sec" id="map">
+    <div class="sechead rv"><h2 class="r">会場マップ</h2><p>有明アリーナ 2階、Cブロック側のコンコース（ゲート4とゲート7の間）です。</p></div>
+    <div class="mapbox rv">
+      <svg viewBox="0 0 420 330" role="img" aria-label="有明アリーナ2階の簡単な地図。体験コーナーはCブロック側のコンコース、ゲート4とゲート7の間にあります">
+        <rect x="40" y="34" width="300" height="262" rx="22" fill="#eef1f6" stroke="#c7cfdc" stroke-width="2"/>
+        <rect x="96" y="86" width="188" height="158" rx="14" fill="#fff" stroke="#c7cfdc" stroke-width="2"/>
+        <text x="190" y="170" text-anchor="middle" font-size="12" fill="#8a94a8" font-weight="700">メインアリーナ</text>
+        <g font-family="Zen Maru Gothic, sans-serif" font-weight="900" font-size="22" text-anchor="middle">
+          <rect x="173" y="70" width="34" height="30" rx="6" fill="#9db4e6"/><text x="190" y="93" fill="#fff">D</text>
+          <rect x="173" y="230" width="34" height="30" rx="6" fill="#d4a6dc"/><text x="190" y="253" fill="#fff">B</text>
+          <rect x="80" y="150" width="34" height="30" rx="6" fill="#8fc565"/><text x="97" y="173" fill="#fff">A</text>
+          <rect x="266" y="150" width="34" height="30" rx="6" fill="#e9ad3c"/><text x="283" y="173" fill="#fff">C</text>
+        </g>
+        <!-- 体験コーナー（Cブロック側のコンコース） -->
+        <rect x="300" y="96" width="34" height="138" rx="10" fill="#ffd60a" stroke="#12306b" stroke-width="3" class="here"/>
+        <g class="pin"><path d="M317 118c-11 0-19 8-19 18 0 13 19 30 19 30s19-17 19-30c0-10-8-18-19-18z" fill="#e5133a" stroke="#fff" stroke-width="3"/><circle cx="317" cy="136" r="6" fill="#fff"/></g>
+        <g font-family="Zen Maru Gothic, sans-serif" font-weight="900">
+          <rect x="300" y="6" width="62" height="34" rx="6" fill="#1c2540"/><text x="331" y="29" text-anchor="middle" font-size="15" fill="#fff">ゲート7</text>
+          <rect x="300" y="290" width="62" height="34" rx="6" fill="#1c2540"/><text x="331" y="313" text-anchor="middle" font-size="15" fill="#fff">ゲート4</text>
+        </g>
+        <path d="M331 40v22M331 290v-22" stroke="#1c2540" stroke-width="3" stroke-dasharray="4 4"/>
+        <g font-family="Zen Maru Gothic, sans-serif" font-weight="900" fill="#12306b">
+          <text x="350" y="160" font-size="15">体験</text><text x="350" y="178" font-size="15">コーナー</text>
+        </g>
+        <text x="48" y="26" font-size="13" font-weight="800" fill="#12306b">2階（2F）</text>
+        <text x="48" y="318" font-size="10.5" fill="#8a94a8">※ 位置関係を示した簡単な図です</text>
+      </svg>
+      <a class="maplink" href="https://ariake-arena.tokyo/floor/" target="_blank" rel="noopener">有明アリーナ公式のフロアマップを見る <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
 
   <section class="sec" id="corners">
-    <div class="sechead rv"><span class="no">01</span><h2>3つのコーナー</h2></div>
+    <div class="sechead rv"><h2 class="r">3つの体験コーナー</h2></div>
     <div class="corners">
-      <article class="corner rv">
-        <div class="lbl"><i>A</i>どなたでも</div>
-        <h3>新聞クイズ</h3>
-        <p>本物の新聞記事から出題する3択クイズ。東京理科大学ゆかりのノーベル賞のニュースも登場します。</p>
-        <span class="pending">コーナー名・くわしい内容は準備中</span>
+      <article class="corner q rv">
+        <svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><rect x="10" y="16" width="56" height="62" rx="5" fill="#fff" stroke="#12306b" stroke-width="4"/><rect x="19" y="26" width="18" height="13" fill="#2a9be6"/><path d="M43 28h14M43 36h14M19 48h38M19 57h38M19 66h24" stroke="#12306b" stroke-width="4" stroke-linecap="round"/><circle cx="66" cy="60" r="15" fill="#e3f3ff" stroke="#12306b" stroke-width="5"/><path d="M77 71l11 11" stroke="#12306b" stroke-width="7" stroke-linecap="round"/><path d="M63 53a7 7 0 0 1 8 4" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"/></svg>
+        <span class="name r">クイズでダンク！</span>
+        <div class="catch r">新聞記事を読んで<br>3問にチャレンジ！</div>
+        <p>本物の新聞の記事から出題する3択クイズです。東京理科大学ゆかりのノーベル賞のニュースも登場します。</p>
+        <div class="tags"><span class="tag">どなたでも</span></div>
       </article>
-      <article class="corner rv">
-        <div class="lbl"><i>B</i>どなたでも・何人でも</div>
-        <h3>記念号外フォト</h3>
-        <p>撮った写真が、新聞「号外」の一面に。見出しと背景を選んで撮影すると、あなただけの記念号外ができあがります。写真とPDFはスマホで受け取れます。</p>
+      <article class="corner p rv">
+        <svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><rect x="8" y="14" width="62" height="50" rx="5" fill="#fff" stroke="#12306b" stroke-width="4"/><rect x="16" y="22" width="46" height="34" fill="#e5f7ea"/><circle cx="33" cy="36" r="6" fill="#2fae6a"/><path d="M23 56c2-9 18-9 20 0" fill="#2fae6a"/><circle cx="49" cy="38" r="5" fill="#ffd60a"/><path d="M41 56c2-7 14-7 16 0" fill="#ffd60a"/><rect x="48" y="52" width="40" height="30" rx="6" fill="#fff" stroke="#12306b" stroke-width="4"/><rect x="58" y="46" width="14" height="8" rx="2" fill="#12306b"/><circle cx="68" cy="67" r="9" fill="#e3f3ff" stroke="#12306b" stroke-width="4"/><path d="M80 18l6-7M84 30h8M76 10l1-8" stroke="#ff6a13" stroke-width="4" stroke-linecap="round"/></svg>
+        <span class="name r">記念号外フォト</span>
+        <div class="catch r">あなたが新聞の一面に！<br>世界にひとつの「記念号外」</div>
+        <p>見出しと背景を選んで撮影すると、新聞「号外」の一面風の記念写真ができあがります。写真とPDFはスマホで受け取れます。</p>
+        <div class="tags"><span class="tag">どなたでも</span><span class="tag">何人でもOK</span></div>
         <a class="more" href="#flow">参加の流れ <span aria-hidden="true">↓</span></a>
       </article>
-      <article class="corner rv">
-        <div class="lbl"><i>C</i>こども向け・先着順</div>
-        <h3>スクイーズ作りコーナー</h3>
-        <p>ふわふわのスクイーズを自分で作って持ち帰れます。数に限りがあるため、こども用のカードをお持ちの方を番号順にお呼びします。</p>
+      <article class="corner s rv">
+        <svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="12" r="7" fill="none" stroke="#12306b" stroke-width="4"/><rect x="12" y="18" width="72" height="66" rx="12" fill="#e9f4ff" stroke="#12306b" stroke-width="4"/><path d="M30 48c-6-14 4-22 8-12 4-10 14-2 8 12 6 10-2 20-8 16-6 4-14-6-8-16z" fill="#2a9be6"/><circle cx="64" cy="44" r="10" fill="#ff6a13"/><path d="M57 40c4 3 10 3 14 0M64 34v20" stroke="#12306b" stroke-width="2"/><path d="M60 62l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#1c2540"/><circle cx="22" cy="30" r="2.5" fill="#fff"/><circle cx="76" cy="72" r="2.5" fill="#fff"/></svg>
+        <span class="name r">スクイーズ作りコーナー</span>
+        <div class="catch r">自分だけの<br>マイスクイーズをつくろう！</div>
+        <p>ふわふわのスクイーズを自分で作って持ち帰れます。こども用のカードをお持ちの方を、番号順にお呼びします。</p>
+        <div class="tags"><span class="tag">こども向け</span><span class="tag hot">先着250名限定</span></div>
         <a class="more" href="#flow-squeeze">参加の流れ <span aria-hidden="true">↓</span></a>
       </article>
     </div>
   </section>
 
   <section class="sec" id="flow">
-    <div class="sechead rv"><span class="no">02</span><h2>参加の流れ</h2></div>
+    <div class="sechead rv"><h2 class="r">参加の流れ</h2></div>
     <div class="flow">
-      <div class="rv">
-        <h3>記念号外フォト</h3>
+      <div class="flowbox p rv">
+        <h3 class="r">記念号外フォト</h3>
         <ol class="steps">
           <li><b>カードを受け取る</b><span>ブースで、QRコードつきのカードをお渡しします。</span></li>
           <li><b>スマホでQRを読み取る</b><span>4けたのパスワードを決めて、号外の見出しと背景を選びます。</span></li>
@@ -240,10 +309,10 @@ footer dd { display: inline; margin: 0; }
         </ol>
         <p class="note">受け取りは1月31日（日）23:59まで。期限を過ぎると写真は削除されます。スマホをお持ちでない方は、係がお手伝いします。</p>
       </div>
-      <div class="rv" id="flow-squeeze">
-        <h3>スクイーズ作りコーナー</h3>
+      <div class="flowbox s rv" id="flow-squeeze">
+        <h3 class="r">スクイーズ作りコーナー</h3>
         <ol class="steps">
-          <li><b>こども用のカードを受け取る</b><span>番号つきのカードです。先着順のため、なくなりしだい終了します。</span></li>
+          <li><b>こども用のカードを受け取る</b><span>番号つきのカードです。先着250名限定で、なくなりしだい終了します。</span></li>
           <li><b>呼び出しを待つ</b><span>カードのQRをスマホで読み取ると、いま何番までお呼びしているかと、待ち時間の目安が分かります。</span></li>
           <li><b>番号が呼ばれたらブースへ</b><span>1回10人ずつ、約10分で作ります。</span></li>
         </ol>
@@ -252,53 +321,56 @@ footer dd { display: inline; margin: 0; }
   </section>
 
   <section class="sec" id="news">
-    <div class="sechead rv"><span class="no">03</span><h2>お知らせ</h2></div>
-    <div class="news rv"><b>COMING SOON</b>当日のくわしい情報や混み具合は、このページでお知らせします。</div>
+    <div class="sechead rv"><h2 class="r">お知らせ</h2></div>
+    <div class="news rv"><b class="r">COMING SOON</b>当日のくわしい情報や混み具合は、このページでお知らせします。</div>
   </section>
 
   <section class="sec" id="faq">
-    <div class="sechead rv"><span class="no">04</span><h2>よくある質問</h2></div>
+    <div class="sechead rv"><h2 class="r">よくある質問</h2></div>
     <div class="faq rv" id="faqList">
-      <details><summary>ブースに参加するには？</summary><div class="ans"><div>ブースは有明アリーナの中にあるため、1月24日（日）の試合のチケットが必要です。チケットは<a href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">TUBC公式の試合ページ</a>からお求めください。</div></div></details>
+      <details><summary>参加するには何が必要ですか？</summary><div class="ans"><div>体験コーナーは有明アリーナの中にあるため、1月24日（日）の試合のチケットが必要です。チケットは<a href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">TUBC公式の試合ページ</a>からお求めください。</div></div></details>
+      <details><summary>参加費はかかりますか？</summary><div class="ans"><div>体験への参加は無料です（入場には試合のチケットが必要です）。</div></div></details>
       <details><summary>記念号外フォトは何人まで一緒に写れますか？</summary><div class="ans"><div>おひとりでも、ご家族やお友だちと一緒でも撮影できます。カード1枚で号外1枚です。グループで撮るときは、代表の方のカード1枚で大丈夫です。</div></div></details>
       <details><summary>スマホを持っていなくても参加できますか？</summary><div class="ans"><div>はい。記念号外フォトの手続きは、ブースの係がお手伝いします。写真の受け取りには、スマホなどが必要です。</div></div></details>
       <details><summary>写真はいつまで受け取れますか？</summary><div class="ans"><div>1月31日（日）23:59までです。期限を過ぎると、写真とPDFは削除されます。</div></div></details>
       <details><summary>カードをなくしてしまったら？</summary><div class="ans"><div>カードのQRコードとパスワードがないと受け取れません。なくしたときは、ブースの係にお声がけください。</div></div></details>
     </div>
   </section>
+</main>
 
-  <footer class="rv">
+<footer>
+  <div class="wrap">
+    <div class="ttl r">科学のワクワク体験</div>
     <dl>
       <div><dt>企画・運営</dt><dd>東京理科大学 経営学部 経営学科 新井研究室</dd></div>
       <div><dt>協力</dt><dd>日刊工業新聞社／東京ユナイテッドバスケットボールクラブ</dd></div>
     </dl>
-    内容は予告なく変わることがあります。<br>
-    このページでは、閲覧状況の把握のために Google アナリティクス（Cookie を使用）を利用しています。個人を特定する情報は集めていません。くわしくは <a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a> をご覧ください。
-  </footer>
-</main>
+    <div class="small">内容は予告なく変わることがあります。<br>
+    このページでは、閲覧状況の把握のために Google アナリティクス（Cookie を使用）を利用しています。個人を特定する情報は集めていません。くわしくは <a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a> をご覧ください。</div>
+  </div>
+</footer>
 
 <script>
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // スクロールで、少しずつ出てくる
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return;
     io.unobserve(e.target);
     const vis = [...document.querySelectorAll('.rv:not(.in)')].filter(x => x.getBoundingClientRect().top < innerHeight);
-    setTimeout(() => e.target.classList.add('in'), reduce ? 0 : Math.max(0, vis.indexOf(e.target)) * 70);
+    setTimeout(() => e.target.classList.add('in'), reduce ? 0 : Math.max(0, vis.indexOf(e.target)) * 80);
   }), { rootMargin: '0px 0px -5% 0px', threshold: .06 });
   document.querySelectorAll('.rv').forEach(el => io.observe(el));
 
-  // 目次：いま読んでいる段に下線
+  // 目次：いま読んでいるところを黄色に
   const links = [...document.querySelectorAll('.toc a')];
   const secs = links.map(a => document.querySelector(a.getAttribute('href')));
   const mark = () => {
-    const y = 90; let k = 0;
-    secs.forEach((s, i) => { if (s.getBoundingClientRect().top - y < 0) k = i; });
+    let k = 0;
+    secs.forEach((s, i) => { if (s.getBoundingClientRect().top - 80 < 0) k = i; });
     if (innerHeight + scrollY >= document.body.scrollHeight - 4) k = secs.length - 1;
     links.forEach((a, i) => a.classList.toggle('on', i === k));
-    const on = links[k]; const bar = on.parentElement;
-    if (on.offsetLeft < bar.scrollLeft || on.offsetLeft + on.offsetWidth > bar.scrollLeft + bar.clientWidth) bar.scrollTo({ left: on.offsetLeft - 20, behavior: reduce ? 'auto' : 'smooth' });
+    const on = links[k], bar = on.parentElement;
+    if (on.offsetLeft < bar.scrollLeft || on.offsetLeft + on.offsetWidth > bar.scrollLeft + bar.clientWidth) bar.scrollTo({ left: on.offsetLeft - 16, behavior: reduce ? 'auto' : 'smooth' });
   };
   addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true }); mark();
 
