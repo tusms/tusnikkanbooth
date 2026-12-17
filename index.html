@@ -57,8 +57,9 @@ a { color: inherit; }
     linear-gradient(180deg, #a9ddff 0%, #d6f0ff 60%, #eef8ff 100%); }
 .hero .wrap { position: relative; text-align: center; padding-top: calc(26px + env(safe-area-inset-top, 0px)); padding-bottom: 44px; }
 .partners { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 6px; font-size: 10px; font-weight: 500; color: rgba(18,48,107,.7); letter-spacing: .02em; }
+.pagelabel { display: inline-block; margin-bottom: 10px; background: var(--navy); color: #fff; font-size: 13px; letter-spacing: .08em; padding: 4px 14px 5px; border-radius: 999px; }
 .partners i { font-style: normal; color: rgba(18,48,107,.45); }
-.ribbon { display: inline-block; margin: 26px auto 4px; padding: 6px 22px 7px; color: #fff; background: var(--red);
+.ribbon { display: inline-block; margin: 20px auto 4px; padding: 6px 22px 7px; color: #fff; background: var(--red);
   font-size: clamp(15px, 4.2vw, 22px); letter-spacing: .05em; transform: rotate(-1.5deg);
   clip-path: polygon(0 0, 100% 0, 97.5% 50%, 100% 100%, 0 100%, 2.5% 50%); }
 h1 { margin: 8px 0 0; line-height: 1.12; font-size: clamp(44px, 13vw, 96px); letter-spacing: .02em; color: var(--navy); }
@@ -186,6 +187,7 @@ footer a { color: inherit; }
 
 <header class="hero" id="top">
   <div class="wrap">
+    <div class="pagelabel r">TUBCホームゲーム 特設ページ</div>
     <div class="partners"><span>東京ユナイテッドバスケットボールクラブ</span><i>×</i><span>東京理科大学</span><i>×</i><span>日刊工業新聞社</span></div>
     <div><span class="ribbon r">学んで、作って、思い出に残そう！</span></div>
     <h1 class="r"><span class="ln">科学の</span><span class="ln"><span class="wk">ワクワク</span>体験</span></h1>
