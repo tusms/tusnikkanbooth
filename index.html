@@ -28,8 +28,8 @@
   --navy: #12306b; --blue: #1b8fe0; --sky: #d9f0ff; --sky2: #bfe5ff;
   --red: #e5133a; --orange: #ff6a13; --yellow: #ffd60a; --cream: #fffdf6;
   --q: #2a9be6; --q-bg: #e3f3ff;          /* クイズでダンク！：青 */
-  --s: #ef4f8b; --s-bg: #ffe8f0;          /* スクイーズ作りコーナー：ピンク */
-  --p: #2fae6a; --p-bg: #e5f7ea;          /* 記念号外フォト：緑 */
+  --s: #f28a1a; --s-bg: #fff0dc;          /* スクイーズ作りコーナー：オレンジ（整理券と同じ） */
+  --p: #e8508a; --p-bg: #ffe8f1;          /* 記念号外フォト：ピンク（整理券と同じ） */
   --ink: #1c2540; --sub: #5a647a; --line: #e2e6ee;
   --round: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
   --sans: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
@@ -69,17 +69,17 @@ h1 .ln { display: block; white-space: nowrap; }
 .free { display: inline-block; margin-top: 18px; background: var(--yellow); color: var(--navy); border-radius: 6px; padding: 5px 18px 6px; font-size: 18px; }
 
 /* ---- 日時の帯（チラシ下の紺色の帯） */
-.when { background: var(--navy); color: #fff; border-radius: 14px; padding: 22px 22px; margin: 32px 0 0; display: grid; gap: 14px; }
+.when { background: #fff; color: var(--navy); border: 1px solid var(--line); border-top: 4px solid var(--navy); border-radius: 14px; padding: 20px 22px; margin: 32px 0 0; display: grid; gap: 14px; }
 .when .date { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
 .when .y { font-size: 17px; }
 .when .md { font-size: 54px; line-height: 1; }
-.when .dw { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: #fff; color: var(--red); font-size: 17px; transform: translateY(-6px); }
+.when .dw { display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--red); color: #fff; font-size: 17px; transform: translateY(-6px); }
 .when dl { margin: 0; display: grid; gap: 4px; font-size: 14.5px; }
 .when dl div { display: flex; gap: 12px; }
-.when dt { flex: 0 0 3.2em; color: rgba(255,255,255,.62); }
-.when dd { margin: 0; font-weight: 700; }
+.when dt { flex: 0 0 3.2em; color: var(--sub); }
+.when dd { margin: 0; font-weight: 700; color: var(--ink); }
 .ib { display: inline-block; }
-.when .sp { align-self: center; justify-self: start; border: 1.5px solid var(--yellow); color: var(--yellow); border-radius: 8px; padding: 6px 14px; font-size: 15px; line-height: 1.45; text-align: center; }
+.when .sp { align-self: center; justify-self: start; background: var(--yellow); color: var(--navy); border-radius: 8px; padding: 6px 14px; font-size: 15px; line-height: 1.45; text-align: center; }
 
 /* ---- チケットの案内 */
 .ticket { margin: 16px 0 0; background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; display: grid; }
@@ -270,7 +270,7 @@ footer a { color: inherit; }
         <a class="more" href="#flow-quiz">参加の流れ <span aria-hidden="true">↓</span></a>
       </article>
       <article class="corner p rv">
-        <svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><rect x="8" y="14" width="62" height="50" rx="5" fill="#fff" stroke="#12306b" stroke-width="4"/><rect x="16" y="22" width="46" height="34" fill="#e5f7ea"/><circle cx="33" cy="36" r="6" fill="#2fae6a"/><path d="M23 56c2-9 18-9 20 0" fill="#2fae6a"/><circle cx="49" cy="38" r="5" fill="#ffd60a"/><path d="M41 56c2-7 14-7 16 0" fill="#ffd60a"/><rect x="48" y="52" width="40" height="30" rx="6" fill="#fff" stroke="#12306b" stroke-width="4"/><rect x="58" y="46" width="14" height="8" rx="2" fill="#12306b"/><circle cx="68" cy="67" r="9" fill="#e3f3ff" stroke="#12306b" stroke-width="4"/><path d="M80 18l6-7M84 30h8M76 10l1-8" stroke="#ff6a13" stroke-width="4" stroke-linecap="round"/></svg>
+        <svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><rect x="8" y="14" width="62" height="50" rx="5" fill="#fff" stroke="#12306b" stroke-width="4"/><rect x="16" y="22" width="46" height="34" fill="#ffe8f1"/><circle cx="33" cy="36" r="6" fill="#e8508a"/><path d="M23 56c2-9 18-9 20 0" fill="#e8508a"/><circle cx="49" cy="38" r="5" fill="#ffd60a"/><path d="M41 56c2-7 14-7 16 0" fill="#ffd60a"/><rect x="48" y="52" width="40" height="30" rx="6" fill="#fff" stroke="#12306b" stroke-width="4"/><rect x="58" y="46" width="14" height="8" rx="2" fill="#12306b"/><circle cx="68" cy="67" r="9" fill="#e3f3ff" stroke="#12306b" stroke-width="4"/><path d="M80 18l6-7M84 30h8M76 10l1-8" stroke="#ff6a13" stroke-width="4" stroke-linecap="round"/></svg>
         <span class="name r">記念号外フォト</span>
         <div class="catch r">あなたが新聞の一面に！<br>世界にひとつの「記念号外」</div>
         <p>見出しと背景を選んで撮影すると、新聞「号外」の一面風の記念写真ができあがります。写真とPDFはスマホで受け取れます。クイズの前でも後でも参加できます。</p>
@@ -278,7 +278,7 @@ footer a { color: inherit; }
         <a class="more" href="#flow-photo">参加の流れ <span aria-hidden="true">↓</span></a>
       </article>
       <article class="corner s rv">
-        <svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="12" r="7" fill="none" stroke="#12306b" stroke-width="4"/><rect x="12" y="18" width="72" height="66" rx="12" fill="#e9f4ff" stroke="#12306b" stroke-width="4"/><path d="M30 48c-6-14 4-22 8-12 4-10 14-2 8 12 6 10-2 20-8 16-6 4-14-6-8-16z" fill="#2a9be6"/><circle cx="64" cy="44" r="10" fill="#ff6a13"/><path d="M57 40c4 3 10 3 14 0M64 34v20" stroke="#12306b" stroke-width="2"/><path d="M60 62l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#1c2540"/><circle cx="22" cy="30" r="2.5" fill="#fff"/><circle cx="76" cy="72" r="2.5" fill="#fff"/></svg>
+        <svg class="ic" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="12" r="7" fill="none" stroke="#12306b" stroke-width="4"/><rect x="12" y="18" width="72" height="66" rx="12" fill="#fff0dc" stroke="#12306b" stroke-width="4"/><path d="M30 48c-6-14 4-22 8-12 4-10 14-2 8 12 6 10-2 20-8 16-6 4-14-6-8-16z" fill="#f28a1a"/><circle cx="64" cy="44" r="10" fill="#ffd60a"/><path d="M57 40c4 3 10 3 14 0M64 34v20" stroke="#12306b" stroke-width="2"/><path d="M60 62l4 8 9 1-7 6 2 9-8-5-8 5 2-9-7-6 9-1z" fill="#1c2540"/><circle cx="22" cy="30" r="2.5" fill="#fff"/><circle cx="76" cy="72" r="2.5" fill="#fff"/></svg>
         <span class="name r">スクイーズ作りコーナー</span>
         <div class="catch r">自分だけの<br>マイスクイーズをつくろう！</div>
         <p>ぷにぷにのスクイーズを自分で作って持ち帰れます。「クイズでダンク！」に参加してアンケートに答えたお子さまに整理券をお渡しし、番号順にお呼びします。</p>
