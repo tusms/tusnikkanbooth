@@ -23,16 +23,16 @@ details{border:1px solid #d5dae0;border-radius:12px;padding:9px 14px;margin:12px
 <div id="v0"><p id="v0t"></p><button class="bt" id="v0b" hidden>もう一度読み込む</button></div>
 <div id="vNote" hidden><h1>お問い合わせの前に</h1><p>次のことをご確認ください。</p><ul class="nl">
 <li><b>個人情報は書かないでください</b>名前・電話番号・メールアドレスなどは、お聞きしません。写真についてのお問い合わせでは、写真を探すために、だいたいの年齢・性別・服の色などをお聞きします。</li>
-<li><b>「番号」と「パスワード」の両方が必要です</b>返信は、このページで見ます。開くには、<em>送信したあとに出る「お問い合わせ番号」（6けた）</em>と、<em>ご自分で決める「パスワード」</em>が必要です。メモかスクリーンショットで残してください。</li>
-<li><b>再発行や再設定はできません</b>番号かパスワードのどちらかが分からなくなると、そのお問い合わせは開けません。その場合は、もう一度新しく送ってください。</li>
-<li><b>パスワードは、運営側にも分かりません</b>元に戻せない形に暗号化して保存するため、こちらで確認することは一切できません。</li>
+<li><b>「お問い合わせ番号」と「問い合わせ用パスワード」の両方が必要です</b>返信は、このページで見ます。開くには、<em>送信したあとに出る「お問い合わせ番号」（6けた）</em>と、<em>ご自分で決める「問い合わせ用パスワード」</em>が必要です。メモかスクリーンショットで残してください。写真の受け取りに使うパスワードとは、別のものです。</li>
+<li><b>再発行や再設定はできません</b>お問い合わせ番号か問い合わせ用パスワードのどちらかが分からなくなると、そのお問い合わせは開けません。その場合は、もう一度新しく送ってください。</li>
+<li><b>問い合わせ用パスワードは、運営側にも分かりません</b>元に戻せない形に暗号化して保存するため、こちらで確認することは一切できません。</li>
 <li><b>返信に時間がかかる場合があります</b>学生が運営しているため、内容によっては返信できない場合もあります。返信が来ても通知は届かないので、ときどきこのページを開いてください。</li></ul>
 <p class="s">新しいお問い合わせの受付：1月31日（日）23:59まで</p><button type="button" class="bt" id="nb">確認しました</button><button type="button" class="bt b2" id="np">前に送ったお問い合わせを開く</button></div>
 <div id="vForm" hidden><h1>お問い合わせ</h1><div class="nt" id="nt">学生が運営しているため、返信に時間がかかる場合や、内容によっては返信できない場合があります。あらかじめご了承ください。<span id="limit"><br><b>新しいお問い合わせの受付：1月31日（日）23:59まで</b></span></div>
 <div class="an" id="stop" hidden></div><button type="button" class="bt b2" id="prev">前に送ったお問い合わせを開く</button>
 <h2 id="hd"><i class="st">1</i>何についてのお問い合わせですか？</h2><div id="tps"></div><div id="ans"></div><form id="fm" novalidate></form></div>
-<div id="vDone" hidden><h1>送信しました</h1><p>お問い合わせ番号</p><div class="no" id="dn"></div><p><b>この番号と、決めたパスワードで、返信を見られます。</b><br>メモかスクリーンショットで残してください。</p><div class="nt">番号やパスワードを忘れると、このお問い合わせは開けません。その場合は、もう一度新しく送ってください。</div><p class="s">返信が来ても、通知は届きません。ときどき開いて確かめてください。</p><p class="er" id="de" role="alert"></p><button class="bt" id="dg">やり取りのページを開く</button></div>
-<div id="vLogin" hidden><h1>お問い合わせを開く</h1><form id="lf" novalidate><label for="li">お問い合わせ番号 <small>（6けた）</small></label><input type="text" id="li" inputmode="numeric" maxlength="6" autocomplete="off"><label for="lp">お問い合わせ用のパスワード</label><input type="password" id="lp" autocomplete="off" maxlength="64"><p class="er" id="le" role="alert"></p><button class="bt" id="lg">開く</button></form><button class="bt b2" id="lb">もどる</button></div>
+<div id="vDone" hidden><h1>送信しました</h1><p>お問い合わせ番号</p><div class="no" id="dn"></div><p><b>この番号と、決めた「問い合わせ用パスワード」で、返信を見られます。</b><br>メモかスクリーンショットで残してください。</p><div class="nt">お問い合わせ番号や問い合わせ用パスワードを忘れると、このお問い合わせは開けません。その場合は、もう一度新しく送ってください。</div><p class="s">返信が来ても、通知は届きません。ときどき開いて確かめてください。</p><p class="er" id="de" role="alert"></p><button class="bt" id="dg">やり取りのページを開く</button></div>
+<div id="vLogin" hidden><h1>お問い合わせを開く</h1><form id="lf" novalidate><label for="li">お問い合わせ番号 <small>（6けた）</small></label><input type="text" id="li" inputmode="numeric" maxlength="6" autocomplete="off"><label for="lp">問い合わせ用パスワード</label><input type="password" id="lp" autocomplete="off" maxlength="64"><p class="er" id="le" role="alert"></p><button class="bt" id="lg">開く</button></form><button class="bt b2" id="lb">もどる</button></div>
 <div id="vChat" hidden><h1>やり取り</h1><p class="s" id="ci"></p><details><summary>送った内容</summary><p class="s" id="ct"></p><dl id="ca"></dl></details><div id="cm" aria-live="polite"></div><button type="button" class="bt b2" id="cr">返信が来ているか確かめる</button><form id="cs" novalidate><label for="cx">続きを書く</label><textarea id="cx" maxlength="1000"></textarea><p class="er" id="ce" role="alert"></p><button class="bt" id="cg">送る</button></form><button type="button" class="bt b2" id="cb">とじる</button></div>
 <a class="back" href="./">← 特設ページにもどる</a></main>
 <script>
@@ -68,8 +68,8 @@ const rid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
 async function call(b){const end=Date.now()+40000;let w=900;for(;;){const c=new AbortController(),tm=setTimeout(()=>c.abort(),20000);
 try{const r=await fetch(API,{method:'POST',body:JSON.stringify(b),signal:c.signal}),j=JSON.parse(await r.text());if(j.ok===false&&/Exception|Lock|too many|Service|Internal|quota/i.test(j.error||''))throw 0;return j}
 catch(e){if(Date.now()+w>end)return{ok:false,error:'net'};await new Promise(r=>setTimeout(r,w+Math.random()*600));w*=1.7}finally{clearTimeout(tm)}}}
-const ERR={net:'つながりませんでした。電波のよいところで、もう一度お試しください。',limited:'ただいま混み合っています。時間をおいて、もう一度お試しください。',number:'この整理券の番号は見つかりませんでした。番号をご確認ください。',pw:'パスワードは、4文字以上の英数字にしてください。',locked:'まちがいが続いたため、15分ほど開けません。時間をおいてお試しください。',day:'ただいまブースを開催中です。会場の係へお声がけください。',after:'新しいお問い合わせの受付は終了しました。',end:'お問い合わせの対応は、すべて終了しました。',off:'ただいま受け付けていません。',full:'これ以上は送れません。新しくお問い合わせください。',format:'入力内容をご確認ください。'};
-const err=(j)=>j.error==='wrong'?'番号かパスワードがちがいます。'+(j.left?`（あと${j.left}回まちがえると、しばらく開けなくなります）`:''):ERR[j.error]||'うまくいきませんでした。もう一度お試しください。';
+const ERR={net:'つながりませんでした。電波のよいところで、もう一度お試しください。',limited:'ただいま混み合っています。時間をおいて、もう一度お試しください。',number:'この整理券の番号は見つかりませんでした。番号をご確認ください。',pw:'問い合わせ用パスワードは、4文字以上の英数字にしてください。',locked:'まちがいが続いたため、15分ほど開けません。時間をおいてお試しください。',day:'ただいまブースを開催中です。会場の係へお声がけください。',after:'新しいお問い合わせの受付は終了しました。',end:'お問い合わせの対応は、すべて終了しました。',off:'ただいま受け付けていません。',full:'これ以上は送れません。新しくお問い合わせください。',format:'入力内容をご確認ください。'};
+const err=(j)=>j.error==='wrong'?'お問い合わせ番号か問い合わせ用パスワードがちがいます。'+(j.left?`（あと${j.left}回まちがえると、しばらく開けなくなります）`:''):ERR[j.error]||'うまくいきませんでした。もう一度お試しください。';
 const show=id=>{['v0','vNote','vForm','vDone','vLogin','vChat'].forEach(v=>$(v).hidden=v!==id);scrollTo(0,0)};
 const fmt=t=>new Date(t).toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
 function start(){const p=cfg.phase;
@@ -86,13 +86,13 @@ if(d[1]){$('ans').innerHTML=`<div class="an"><b>まずはこちらをご確認�
 function form(d){cid=rid();let h='<h2><i class="st">2</i>くわしく教えてください</h2>';if(ph&&!TOKEN)h+=`<label for="tk">整理券の番号 <small>（4けた・No.のあとの数字）</small></label><input type="text" id="tk" inputmode="numeric" maxlength="4" placeholder="例：0321" autocomplete="off"><label class="ck"><input type="checkbox" id="nk">分からない・持っていない</label>`;
 else if(ph)h+=`<p style="margin-top:18px"><b>整理券の番号：${TNO?'No.'+TNO:'QRコードから読み取りました'}</b></p>`;
 d[2].forEach((f,k)=>{const id='f'+k;h+=`<label for="${id}">${f[1]}${f[0]=='o'?' <small>（任意）</small>':f[0]=='h'?' <small>（覚えている方だけ）</small>':''}</label>`;h+=f[0]=='h'?`<div class="tm"><input type="time" id="${id}"><span>くらい</span></div>`:'sP'.includes(f[0])?`<select id="${id}" class="rq"><option value="">選んでください</option>${f[2].map(o=>`<option>${o}</option>`).join('')}</select>`:`<textarea id="${id}" maxlength="1000" class="${f[0]=='t'?'rq':''}" placeholder="${f[2]}"></textarea>`;if(f[0]=='P')h+=`<div id="ps" data-f="${id}"></div>`});
-h+=`<p class="s">名前・電話番号・メールアドレスは書かないでください。</p><label for="p">お問い合わせ用のパスワード <small>（4文字以上の英数字）</small></label><input type="password" id="p" autocomplete="off" maxlength="64"><label for="q">確認のため、もう一度</label><input type="password" id="q" autocomplete="off" maxlength="64"><p class="s">数字だけ、英字だけ、組み合わせのどれでも使えます。大文字と小文字は区別します。</p><p class="s"><b>忘れると、再設定はできません。</b>${ph?'写真の受け取り用とは別のものです。':''}返信を見るときに使います。</p>`;
+h+=`<p class="s">名前・電話番号・メールアドレスは書かないでください。</p><label for="p">問い合わせ用パスワード <small>（4文字以上の英数字）</small></label><input type="password" id="p" autocomplete="off" maxlength="64"><label for="q">問い合わせ用パスワード <small>（確認のため、もう一度）</small></label><input type="password" id="q" autocomplete="off" maxlength="64"><p class="s">数字だけ、英字だけ、組み合わせのどれでも使えます。大文字と小文字は区別します。</p><p class="s"><b>忘れると、再設定はできません。</b>${ph?'写真の受け取りに使うパスワードとは、別のものです。':''}返信を見るときに使います。</p>`;
 if(d[3])h+=`<label class="ck"><input type="checkbox" id="ok"><span>対応が終わるまで、写真を残すことに同意します</span></label>`;h+=`<p class="er" id="er" role="alert"></p><div id="cf"></div><button class="bt" id="sb">送信する</button>`;$('fm').innerHTML=h;
 if($('ps'))$($('ps').dataset.f).onchange=e=>people(e.target.selectedIndex);
 if($('nk'))$('nk').onchange=e=>{$('tk').disabled=e.target.checked;if(e.target.checked)$('tk').value=''};
 $('fm').onsubmit=e=>{e.preventDefault();$('cf').innerHTML='';let m='',at=null;const no=$('tk')?N('tk'):'';
 const miss=[...document.querySelectorAll('.rq')].find(x=>!x.disabled&&!x.value.trim());
-if($('tk')&&!$('nk').checked&&!/^\d{4}$/.test(no)){m='整理券の番号を4けたで入れるか、「分からない」を選んでください。';at=$('tk')}else if(miss){m='まだ答えていないところがあります。';at=miss}else if(!/^[A-Za-z0-9]{4,64}$/.test(N('p'))){m=ERR.pw;at=$('p')}else if(N('p')!=N('q')){m='2つのパスワードがちがいます。';at=$('q')}
+if($('tk')&&!$('nk').checked&&!/^\d{4}$/.test(no)){m='整理券の番号を4けたで入れるか、「分からない」を選んでください。';at=$('tk')}else if(miss){m='まだ答えていないところがあります。';at=miss}else if(!/^[A-Za-z0-9]{4,64}$/.test(N('p'))){m=ERR.pw;at=$('p')}else if(N('p')!=N('q')){m='2つの問い合わせ用パスワードがちがいます。';at=$('q')}
 $('er').textContent=m;if(m){at.focus();return}
 const qs=[];if(no)qs.push(`整理券の番号は <b>No.${no}</b> で合っていますか？`);if(d[3]&&!$('ok').checked)qs.push('「写真を残すこと」に同意のチェックがありません。<b>このままだと、対応の途中でも、2月1日に写真が消えます。</b>');
 if(!qs.length)return send(d);
