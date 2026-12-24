@@ -5,6 +5,7 @@
 *{box-sizing:border-box;margin:0}body{font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP","Noto Sans CJK JP",sans-serif;background:#fff;color:#161616;font-size:16px;line-height:1.75}
 main{max-width:460px;margin:auto;padding:20px 18px 60px}h1{font-size:24px;color:#1e7f3c}h2{font-size:17px;margin:24px 0 8px}
 .nl{list-style:none;padding:0;margin:14px 0 12px;border-top:1px solid #d5dae0}.nl li{padding:13px 0;border-bottom:1px solid #d5dae0;font-size:15px}.nl b{display:block;font-size:16.5px;color:#1e7f3c}.nl em{font-style:normal;font-weight:700}
+.eye{display:block;font:inherit;font-size:14px;color:#1e7f3c;background:#fff;border:1.5px solid #1e7f3c;border-radius:30px;padding:6px 16px;margin-top:10px;min-height:40px}
 .trial{background:#12306b;color:#fff;padding:10px 18px;font-size:14px;text-align:center;line-height:1.7}.trial button{font:inherit;color:#12306b;padding:5px 14px;margin:6px 3px 0;border:1px solid #fff;border-radius:8px;background:#fff;opacity:.6}.trial .on{opacity:1;font-weight:700;outline:3px solid #ffd60a}.old{background:#eceff2;padding:10px 18px;font-size:13px;text-align:center}.dev button{font:inherit;padding:5px 14px;margin:0 3px;border:1px solid #889;border-radius:8px;background:#fff}.dev .on{background:#334;color:#fff}
 .nt{background:#fdf6e0;border:1px solid #ecd9a0;border-radius:10px;padding:10px 14px;font-size:14px;margin:12px 0}
 .tp{display:block;width:100%;text-align:left;font:inherit;font-weight:700;color:#161616;background:#fff;border:1.5px solid #c4cad1;border-radius:12px;padding:12px 14px;margin-top:9px;min-height:50px}.tp.on{border-color:#1e7f3c;background:#eef8f1;color:#1e7f3c}
@@ -32,9 +33,9 @@ details{border:1px solid #d5dae0;border-radius:12px;padding:9px 14px;margin:12px
 <div class="an" id="stop" hidden></div><button type="button" class="bt b2" id="prev">前に送ったお問い合わせを開く</button>
 <h2 id="hd"><i class="st">1</i>何についてのお問い合わせですか？</h2><div id="tps"></div><div id="ans"></div><form id="fm" novalidate></form></div>
 <div id="vDone" hidden><h1>送信しました</h1><p>お問い合わせ番号</p><div class="no" id="dn"></div><p><b>この番号と、決めた「問い合わせ用パスワード」で、返信を見られます。</b><br>メモかスクリーンショットで残してください。</p><div class="nt">お問い合わせ番号や問い合わせ用パスワードを忘れると、このお問い合わせは開けません。その場合は、もう一度新しく送ってください。</div><p class="s">返信が来ても、通知は届きません。ときどき開いて確かめてください。</p><p class="er" id="de" role="alert"></p><button class="bt" id="dg">やり取りのページを開く</button></div>
-<div id="vLogin" hidden><h1>お問い合わせを開く</h1><form id="lf" novalidate><label for="li">お問い合わせ番号 <small>（6けた）</small></label><input type="text" id="li" inputmode="numeric" maxlength="6" autocomplete="off"><label for="lp">問い合わせ用パスワード</label><input type="password" id="lp" autocomplete="off" maxlength="64"><p class="er" id="le" role="alert"></p><button class="bt" id="lg">開く</button></form><button class="bt b2" id="lb">もどる</button></div>
+<div id="vLogin" hidden><h1>お問い合わせを開く</h1><form id="lf" novalidate><label for="li">お問い合わせ番号 <small>（6けた）</small></label><input type="text" id="li" inputmode="numeric" maxlength="6" autocomplete="off"><label for="lp">問い合わせ用パスワード</label><input type="password" id="lp" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="64"><button type="button" class="eye" data-for="lp">パスワードを表示</button><p class="er" id="le" role="alert"></p><button class="bt" id="lg">開く</button></form><button class="bt b2" id="lb">もどる</button></div>
 <div id="vChat" hidden><h1>やり取り</h1><p class="s" id="ci"></p><details><summary>送った内容</summary><p class="s" id="ct"></p><dl id="ca"></dl></details><div id="cm" aria-live="polite"></div><button type="button" class="bt b2" id="cr">返信が来ているか確かめる</button><form id="cs" novalidate><label for="cx">続きを書く</label><textarea id="cx" maxlength="1000"></textarea><p class="er" id="ce" role="alert"></p><button class="bt" id="cg">送る</button></form><button type="button" class="bt b2" id="cb">とじる</button></div>
-<a class="back" href="./">← 特設ページにもどる</a></main>
+<a class="back" id="back" href="./">← 特設ページにもどる</a></main>
 <script>
 'use strict';
 const API='https://script.google.com/macros/s/AKfycbxEXdciDqjAdCKejwzieDS-Kr9vQhJfnj9bFHYJvaiZ4l_6sLswEwwepLQcY9aY0AF9/exec';
@@ -60,10 +61,14 @@ const D=[[
 
 const $=i=>document.getElementById(i),N=i=>$(i).value.normalize('NFKC');
 const HS=new URLSearchParams(location.hash.slice(1)),TOKEN=/^[A-Za-z0-9_-]{16,64}$/.test(HS.get('t')||'')?HS.get('t'):'',TNO=/^\d{4}$/.test(HS.get('n')||'')?HS.get('n'):'';
+if(TOKEN){$('back').href='../gogai/?t='+TOKEN;$('back').textContent='← 受け取りページにもどる'}   // 整理券から来た人は、受け取りページへもどす
 if(location.hash)history.replaceState(null,'',location.pathname);   // 整理券の文字列を、アドレス欄に残さない
 const E=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 let seen=false,cfg=null,ph=0,sel=-1,cid='',cur=null;
 const LS={get(){try{return localStorage.getItem('pb_qid')||''}catch(e){return ''}},set(v){try{localStorage.setItem('pb_qid',v)}catch(e){}}};
+// 「パスワードを表示」：押すと見え、もう一度押すと隠す
+const eye=(b,v)=>{b.dataset.for.split(',').forEach(i=>$(i).type=v?'text':'password');b.textContent=v?'パスワードを隠す':'パスワードを表示'};
+document.addEventListener('click',e=>{const b=e.target.closest('.eye');if(b)eye(b,b.textContent=='パスワードを表示')});
 const rid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
 async function call(b){const end=Date.now()+40000;let w=900;for(;;){const c=new AbortController(),tm=setTimeout(()=>c.abort(),20000);
 try{const r=await fetch(API,{method:'POST',body:JSON.stringify(b),signal:c.signal}),j=JSON.parse(await r.text());if(j.ok===false&&/Exception|Lock|too many|Service|Internal|quota/i.test(j.error||''))throw 0;return j}
@@ -86,7 +91,7 @@ if(d[1]){$('ans').innerHTML=`<div class="an"><b>まずはこちらをご確認�
 function form(d){cid=rid();let h='<h2><i class="st">2</i>くわしく教えてください</h2>';if(ph&&!TOKEN)h+=`<label for="tk">整理券の番号 <small>（4けた・No.のあとの数字）</small></label><input type="text" id="tk" inputmode="numeric" maxlength="4" placeholder="例：0321" autocomplete="off"><label class="ck"><input type="checkbox" id="nk">分からない・持っていない</label>`;
 else if(ph)h+=`<p style="margin-top:18px"><b>整理券の番号：${TNO?'No.'+TNO:'QRコードから読み取りました'}</b></p>`;
 d[2].forEach((f,k)=>{const id='f'+k;h+=`<label for="${id}">${f[1]}${f[0]=='o'?' <small>（任意）</small>':f[0]=='h'?' <small>（覚えている方だけ）</small>':''}</label>`;h+=f[0]=='h'?`<div class="tm"><input type="time" id="${id}"><span>くらい</span></div>`:'sP'.includes(f[0])?`<select id="${id}" class="rq"><option value="">選んでください</option>${f[2].map(o=>`<option>${o}</option>`).join('')}</select>`:`<textarea id="${id}" maxlength="1000" class="${f[0]=='t'?'rq':''}" placeholder="${f[2]}"></textarea>`;if(f[0]=='P')h+=`<div id="ps" data-f="${id}"></div>`});
-h+=`<p class="s">名前・電話番号・メールアドレスは書かないでください。</p><label for="p">問い合わせ用パスワード <small>（4文字以上の英数字）</small></label><input type="password" id="p" autocomplete="off" maxlength="64"><label for="q">問い合わせ用パスワード <small>（確認のため、もう一度）</small></label><input type="password" id="q" autocomplete="off" maxlength="64"><p class="s">数字だけ、英字だけ、組み合わせのどれでも使えます。大文字と小文字は区別します。</p><p class="s"><b>忘れると、再設定はできません。</b>${ph?'写真の受け取りに使うパスワードとは、別のものです。':''}返信を見るときに使います。</p>`;
+h+=`<p class="s">名前・電話番号・メールアドレスは書かないでください。</p><label for="p">問い合わせ用パスワード <small>（4文字以上の英数字）</small></label><input type="password" id="p" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="64"><label for="q">問い合わせ用パスワード <small>（確認のため、もう一度）</small></label><input type="password" id="q" autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="64"><button type="button" class="eye" data-for="p,q">パスワードを表示</button><p class="s">数字だけ、英字だけ、組み合わせのどれでも使えます。大文字と小文字は区別します。</p><p class="s"><b>忘れると、再設定はできません。</b>${ph?'写真の受け取りに使うパスワードとは、別のものです。':''}返信を見るときに使います。</p>`;
 if(d[3])h+=`<label class="ck"><input type="checkbox" id="ok"><span>対応が終わるまで、写真を残すことに同意します</span></label>`;h+=`<p class="er" id="er" role="alert"></p><div id="cf"></div><button class="bt" id="sb">送信する</button>`;$('fm').innerHTML=h;
 if($('ps'))$($('ps').dataset.f).onchange=e=>people(e.target.selectedIndex);
 if($('nk'))$('nk').onchange=e=>{$('tk').disabled=e.target.checked;if(e.target.checked)$('tk').value=''};
@@ -115,7 +120,7 @@ $('ca').innerHTML=j.a.map(x=>`<dt>${E(x[0])}</dt><dd>${E(x[1])}</dd>`).join('');
 $('cm').innerHTML=(j.m.length?'':'<p class="nt" style="margin-top:16px">まだ返信はありません。返信が来ても通知は届かないので、ときどきこのページを開いてください。</p>')+j.m.map(m=>`<p class="t${m.w=='g'?' r':''}">${m.w=='g'?'':'ブースの係　'}${fmt(m.t)}</p><div class="m ${m.w=='g'?'me':'op'}">${E(m.x)}${m.l&&m.l.startsWith('https://tusms.github.io/gogai/?t=')?`<a class="bt lk" rel="noopener" target="_blank" href="${E(m.l)}">受け取りページを開く</a>`:''}</div>`).join('');
 $('cs').hidden=!j.can;$('ce').textContent=''}
 $('p0').onclick=()=>{ph=0;sw();topics()};$('p1').onclick=()=>{ph=1;sw();topics()};
-$('prev').onclick=$('np').onclick=()=>{$('li').value=LS.get();$('lp').value='';show('vLogin');($('li').value?$('lp'):$('li')).focus()};$('lb').onclick=$('cb').onclick=()=>{start()};
+$('prev').onclick=$('np').onclick=()=>{$('li').value=LS.get();$('lp').value='';eye(document.querySelector('#lf .eye'),false);show('vLogin');($('li').value?$('lp'):$('li')).focus()};$('lb').onclick=$('cb').onclick=()=>{start()};
 $('lf').onsubmit=e=>{e.preventDefault();const i=N('li').trim();if(!/^\d{6}$/.test(i)){$('le').textContent='お問い合わせ番号は、6けたの数字です。';return}open_(i,N('lp'),$('le'),$('lg'))};
 $('dg').onclick=()=>open_(cur.id,cur.pw,$('de'),$('dg'));
 let mc='';$('cs').onsubmit=async e=>{e.preventDefault();const x=$('cx').value.trim();if(!x){$('ce').textContent='文を入れてください。';return}mc=mc||rid();$('cg').disabled=true;$('ce').textContent='送信しています…';const j=await call({action:'q_send',id:cur.id,pw:cur.pw,x,cid:mc});$('cg').disabled=false;if(!j.ok){$('ce').textContent=err(j);return}mc='';$('cx').value='';chat(j)};
