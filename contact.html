@@ -4,6 +4,7 @@
 <style>
 *{box-sizing:border-box;margin:0}body{font-family:-apple-system,"Hiragino Sans","Yu Gothic","Noto Sans JP","Noto Sans CJK JP",sans-serif;background:#fff;color:#161616;font-size:16px;line-height:1.75}
 main{max-width:460px;margin:auto;padding:20px 18px 60px}h1{font-size:24px;color:#1e7f3c}h2{font-size:17px;margin:24px 0 8px}
+.nl{list-style:none;padding:0;margin:14px 0 12px;border-top:1px solid #d5dae0}.nl li{padding:13px 0;border-bottom:1px solid #d5dae0;font-size:15px}.nl b{display:block;font-size:16.5px;color:#1e7f3c}.nl em{font-style:normal;font-weight:700}
 .trial{background:#12306b;color:#fff;padding:10px 18px;font-size:14px;text-align:center;line-height:1.7}.trial button{font:inherit;color:#12306b;padding:5px 14px;margin:6px 3px 0;border:1px solid #fff;border-radius:8px;background:#fff;opacity:.6}.trial .on{opacity:1;font-weight:700;outline:3px solid #ffd60a}.old{background:#eceff2;padding:10px 18px;font-size:13px;text-align:center}.dev button{font:inherit;padding:5px 14px;margin:0 3px;border:1px solid #889;border-radius:8px;background:#fff}.dev .on{background:#334;color:#fff}
 .nt{background:#fdf6e0;border:1px solid #ecd9a0;border-radius:10px;padding:10px 14px;font-size:14px;margin:12px 0}
 .tp{display:block;width:100%;text-align:left;font:inherit;font-weight:700;color:#161616;background:#fff;border:1.5px solid #c4cad1;border-radius:12px;padding:12px 14px;margin-top:9px;min-height:50px}.tp.on{border-color:#1e7f3c;background:#eef8f1;color:#1e7f3c}
@@ -12,7 +13,7 @@ label{display:block;font-weight:700;margin:18px 0 6px}label small{font-weight:40
 .ck{display:flex;gap:10px;font-weight:400;font-size:15px;align-items:flex-start}.ck input{width:22px;height:22px;flex:none;margin-top:3px}
 .bt{display:block;width:100%;font:inherit;font-weight:700;font-size:17px;background:#1e7f3c;color:#fff;border:0;border-radius:30px;padding:14px;margin-top:22px}.b2{background:#fff;color:#1e7f3c;border:1.5px solid #1e7f3c;font-size:16px;padding:11px;margin-top:14px}
 fieldset{border:1.5px solid #c4cad1;border-radius:12px;padding:2px 14px 14px;margin-top:16px}legend{font-weight:700;color:#1e7f3c;padding:0 8px}fieldset label{margin-top:12px}.lb{font-weight:700;margin-top:14px}.lb small{font-weight:400;color:#555}.cs{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px}.cs label{display:flex;gap:9px;align-items:center;font-weight:400;margin:6px 0 0;min-height:36px}.cs input{width:22px;height:22px}.s{font-size:13.5px;color:#555;margin-top:6px}.er{color:#b3261e;font-weight:700;margin-top:12px}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #7fc296;outline-offset:1px}
-.st{display:inline-block;width:28px;height:28px;line-height:28px;border-radius:50%;background:#1e7f3c;color:#fff;text-align:center;font-style:normal;font-size:15px;margin-right:9px}#fm:not(:empty){margin:34px -18px 0;padding:22px 18px 30px;background:#f1f4f2;border-top:4px solid #1e7f3c}#fm h2{margin-top:0}#fm fieldset{background:#fff}#fm .b2{background:#fff}.tm{display:flex;align-items:center;gap:10px}.tm input{flex:0 1 190px}.tm span{font-weight:700}
+.st{display:inline-block;width:28px;height:28px;line-height:28px;border-radius:50%;background:#1e7f3c;color:#fff;text-align:center;font-style:normal;font-size:15px;margin-right:9px}#fm:not(:empty){margin:34px -18px 0;padding:22px 18px 30px;background:#f1f4f2;border-top:4px solid #1e7f3c}#fm h2{margin-top:0}#hd:focus{outline:none}#fm fieldset{background:#fff}#fm .b2{background:#fff}.tm{display:flex;align-items:center;gap:10px}.tm input{flex:0 1 190px}.tm span{font-weight:700}
 [hidden]{display:none!important}.no{font-size:42px;font-weight:800;letter-spacing:5px;text-align:center;border:2.5px solid #1e7f3c;border-radius:14px;padding:8px;margin:10px 0 14px}
 .m{max-width:86%;border-radius:14px;padding:10px 14px;font-size:15.5px;margin-top:3px;white-space:pre-wrap;overflow-wrap:anywhere}.me{background:#dff1e4;margin-left:auto}.op{background:#eef0f3}.t{font-size:12.5px;color:#555;margin-top:14px}.t.r{text-align:right}
 details{border:1px solid #d5dae0;border-radius:12px;padding:9px 14px;margin:12px 0;font-size:14.5px}summary{font-weight:700;cursor:pointer}dl{margin-top:6px}dt{color:#555;font-size:13px;margin-top:7px}dd{margin:0;overflow-wrap:anywhere}
@@ -20,7 +21,14 @@ details{border:1px solid #d5dae0;border-radius:12px;padding:9px 14px;margin:12px
 <div class="trial" id="trial" hidden><b>お試し中です（正式な受付はまだ始まっていません）</b><br>送った内容は、正式な受付を始めるときに消します。<br><button id="p0">開催前の画面</button><button id="p1">開催後の画面</button></div>
 <main>
 <div id="v0"><p id="v0t"></p><button class="bt" id="v0b" hidden>もう一度読み込む</button></div>
-<div id="vForm" hidden><h1>お問い合わせ</h1><div class="nt">学生が運営しているため、返信に時間がかかる場合や、内容によっては返信できない場合があります。あらかじめご了承ください。<span id="limit"><br><b>新しいお問い合わせの受付：1月31日（日）23:59まで</b></span></div>
+<div id="vNote" hidden><h1>お問い合わせの前に</h1><p>次のことをご確認ください。</p><ul class="nl">
+<li><b>個人情報は書かないでください</b>名前・電話番号・メールアドレスなどは、お聞きしません。写真についてのお問い合わせでは、写真を探すために、だいたいの年齢・性別・服の色などをお聞きします。</li>
+<li><b>「番号」と「パスワード」の両方が必要です</b>返信は、このページで見ます。開くには、<em>送信したあとに出る「お問い合わせ番号」（6けた）</em>と、<em>ご自分で決める「パスワード」</em>が必要です。メモかスクリーンショットで残してください。</li>
+<li><b>再発行や再設定はできません</b>番号かパスワードのどちらかが分からなくなると、そのお問い合わせは開けません。その場合は、もう一度新しく送ってください。</li>
+<li><b>パスワードは、運営側にも分かりません</b>元に戻せない形に暗号化して保存するため、こちらで確認することは一切できません。</li>
+<li><b>返信に時間がかかる場合があります</b>学生が運営しているため、内容によっては返信できない場合もあります。返信が来ても通知は届かないので、ときどきこのページを開いてください。</li></ul>
+<p class="s">新しいお問い合わせの受付：1月31日（日）23:59まで</p><button type="button" class="bt" id="nb">確認しました</button><button type="button" class="bt b2" id="np">前に送ったお問い合わせを開く</button></div>
+<div id="vForm" hidden><h1>お問い合わせ</h1><div class="nt" id="nt">学生が運営しているため、返信に時間がかかる場合や、内容によっては返信できない場合があります。あらかじめご了承ください。<span id="limit"><br><b>新しいお問い合わせの受付：1月31日（日）23:59まで</b></span></div>
 <div class="an" id="stop" hidden></div><button type="button" class="bt b2" id="prev">前に送ったお問い合わせを開く</button>
 <h2 id="hd"><i class="st">1</i>何についてのお問い合わせですか？</h2><div id="tps"></div><div id="ans"></div><form id="fm" novalidate></form></div>
 <div id="vDone" hidden><h1>送信しました</h1><p>お問い合わせ番号</p><div class="no" id="dn"></div><p><b>この番号と、決めたパスワードで、返信を見られます。</b><br>メモかスクリーンショットで残してください。</p><div class="nt">番号やパスワードを忘れると、このお問い合わせは開けません。その場合は、もう一度新しく送ってください。</div><p class="s">返信が来ても、通知は届きません。ときどき開いて確かめてください。</p><p class="er" id="de" role="alert"></p><button class="bt" id="dg">やり取りのページを開く</button></div>
@@ -54,7 +62,7 @@ const $=i=>document.getElementById(i),N=i=>$(i).value.normalize('NFKC');
 const HS=new URLSearchParams(location.hash.slice(1)),TOKEN=/^[A-Za-z0-9_-]{16,64}$/.test(HS.get('t')||'')?HS.get('t'):'',TNO=/^\d{4}$/.test(HS.get('n')||'')?HS.get('n'):'';
 if(location.hash)history.replaceState(null,'',location.pathname);   // 整理券の文字列を、アドレス欄に残さない
 const E=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-let cfg=null,ph=0,sel=-1,cid='',cur=null;
+let seen=false,cfg=null,ph=0,sel=-1,cid='',cur=null;
 const LS={get(){try{return localStorage.getItem('pb_qid')||''}catch(e){return ''}},set(v){try{localStorage.setItem('pb_qid',v)}catch(e){}}};
 const rid=()=>Math.random().toString(36).slice(2)+Date.now().toString(36);
 async function call(b){const end=Date.now()+40000;let w=900;for(;;){const c=new AbortController(),tm=setTimeout(()=>c.abort(),20000);
@@ -62,13 +70,14 @@ try{const r=await fetch(API,{method:'POST',body:JSON.stringify(b),signal:c.signa
 catch(e){if(Date.now()+w>end)return{ok:false,error:'net'};await new Promise(r=>setTimeout(r,w+Math.random()*600));w*=1.7}finally{clearTimeout(tm)}}}
 const ERR={net:'つながりませんでした。電波のよいところで、もう一度お試しください。',limited:'ただいま混み合っています。時間をおいて、もう一度お試しください。',number:'この整理券の番号は見つかりませんでした。番号をご確認ください。',pw:'パスワードは、4文字以上の英数字にしてください。',locked:'まちがいが続いたため、15分ほど開けません。時間をおいてお試しください。',day:'ただいまブースを開催中です。会場の係へお声がけください。',after:'新しいお問い合わせの受付は終了しました。',end:'お問い合わせの対応は、すべて終了しました。',off:'ただいま受け付けていません。',full:'これ以上は送れません。新しくお問い合わせください。',format:'入力内容をご確認ください。'};
 const err=(j)=>j.error==='wrong'?'番号かパスワードがちがいます。'+(j.left?`（あと${j.left}回まちがえると、しばらく開けなくなります）`:''):ERR[j.error]||'うまくいきませんでした。もう一度お試しください。';
-const show=id=>{['v0','vForm','vDone','vLogin','vChat'].forEach(v=>$(v).hidden=v!==id);scrollTo(0,0)};
+const show=id=>{['v0','vNote','vForm','vDone','vLogin','vChat'].forEach(v=>$(v).hidden=v!==id);scrollTo(0,0)};
 const fmt=t=>new Date(t).toLocaleString('ja-JP',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
 function start(){const p=cfg.phase;
 if(cfg.trial&&p!=='end'){$('trial').hidden=false;ph=p==='post'||p==='after'||TOKEN?1:0;sw()}else ph=p==='pre'?0:1;
 if(p==='off'||p==='end'||(!cfg.trial&&(p==='day'||p==='after'))||(cfg.trial&&p==='after')){$('hd').hidden=true;$('limit').hidden=p!=='after';$('tps').innerHTML='';$('ans').innerHTML=$('fm').innerHTML='';
-$('stop').innerHTML={off:'<b>お問い合わせは、まだ受け付けていません</b><br>受付を始めるまで、しばらくお待ちください。',end:'<b>お問い合わせの対応は、すべて終了しました</b><br>ご参加いただき、ありがとうございました。',day:'<b>ただいまブースを開催中です</b><br>お困りのことは、会場の係へお声がけください。',after:'<b>新しいお問い合わせの受付は終了しました</b><br>1月31日までに送ったお問い合わせは、引き続き、返信を見たり、続きを送ったりできます。'}[p];$('stop').hidden=false;$('prev').hidden=p==='off'||p==='end'}else topics();
+$('stop').innerHTML={off:'<b>お問い合わせは、まだ受け付けていません</b><br>受付を始めるまで、しばらくお待ちください。',end:'<b>お問い合わせの対応は、すべて終了しました</b><br>ご参加いただき、ありがとうございました。',day:'<b>ただいまブースを開催中です</b><br>お困りのことは、会場の係へお声がけください。',after:'<b>新しいお問い合わせの受付は終了しました</b><br>1月31日までに送ったお問い合わせは、引き続き、返信を見たり、続きを送ったりできます。'}[p];$('stop').hidden=false;$('prev').hidden=p==='off'||p==='end';$('nt').hidden=false}else{topics();$('nt').hidden=true;if(!seen)return show('vNote')}
 show('vForm')}
+$('nb').onclick=()=>{seen=true;show('vForm');$('hd').tabIndex=-1;$('hd').focus({preventScroll:true})};
 const sw=()=>{$('p0').className=ph?'':'on';$('p1').className=ph?'on':''};
 function topics(){sel=-1;$('ans').innerHTML='';$('fm').innerHTML='';$('tps').innerHTML=D[ph].map((d,i)=>`<button type="button" class="tp" data-i="${i}" aria-pressed="false">${d[0]}</button>`).join('');document.querySelectorAll('.tp').forEach(b=>b.onclick=()=>pick(+b.dataset.i))}
 function pick(i){sel=i;document.querySelectorAll('.tp').forEach((b,k)=>{b.classList.toggle('on',k==i);b.setAttribute('aria-pressed',k==i)});const d=D[ph][i];$('fm').innerHTML='';
@@ -106,7 +115,7 @@ $('ca').innerHTML=j.a.map(x=>`<dt>${E(x[0])}</dt><dd>${E(x[1])}</dd>`).join('');
 $('cm').innerHTML=(j.m.length?'':'<p class="nt" style="margin-top:16px">まだ返信はありません。返信が来ても通知は届かないので、ときどきこのページを開いてください。</p>')+j.m.map(m=>`<p class="t${m.w=='g'?' r':''}">${m.w=='g'?'':'ブースの係　'}${fmt(m.t)}</p><div class="m ${m.w=='g'?'me':'op'}">${E(m.x)}${m.l&&m.l.startsWith('https://tusms.github.io/gogai/?t=')?`<a class="bt lk" rel="noopener" target="_blank" href="${E(m.l)}">受け取りページを開く</a>`:''}</div>`).join('');
 $('cs').hidden=!j.can;$('ce').textContent=''}
 $('p0').onclick=()=>{ph=0;sw();topics()};$('p1').onclick=()=>{ph=1;sw();topics()};
-$('prev').onclick=()=>{$('li').value=LS.get();$('lp').value='';show('vLogin');($('li').value?$('lp'):$('li')).focus()};$('lb').onclick=$('cb').onclick=()=>{start()};
+$('prev').onclick=$('np').onclick=()=>{$('li').value=LS.get();$('lp').value='';show('vLogin');($('li').value?$('lp'):$('li')).focus()};$('lb').onclick=$('cb').onclick=()=>{start()};
 $('lf').onsubmit=e=>{e.preventDefault();const i=N('li').trim();if(!/^\d{6}$/.test(i)){$('le').textContent='お問い合わせ番号は、6けたの数字です。';return}open_(i,N('lp'),$('le'),$('lg'))};
 $('dg').onclick=()=>open_(cur.id,cur.pw,$('de'),$('dg'));
 let mc='';$('cs').onsubmit=async e=>{e.preventDefault();const x=$('cx').value.trim();if(!x){$('ce').textContent='文を入れてください。';return}mc=mc||rid();$('cg').disabled=true;$('ce').textContent='送信しています…';const j=await call({action:'q_send',id:cur.id,pw:cur.pw,x,cid:mc});$('cg').disabled=false;if(!j.ok){$('ce').textContent=err(j);return}mc='';$('cx').value='';chat(j)};
