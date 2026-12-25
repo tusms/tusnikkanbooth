@@ -10,6 +10,12 @@
 <meta property="og:title" content="科学のワクワク体験｜1月24日（日）TUBCホームゲーム特別企画">
 <meta property="og:description" content="クイズでダンク！・記念号外フォト・スクイーズ作りコーナー。体験参加無料。東京理科大学 × 日刊工業新聞社 × TUBC">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://tusms.github.io/tusnikkanbooth/">
+<meta property="og:image" content="https://tusms.github.io/tusnikkanbooth/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
 <!-- Google アナリティクス（アクセス数・訪れた人数・滞在時間などを数える。測定 ID：G-N94FGC437Q） -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-N94FGC437Q"></script>
 <script>
@@ -201,12 +207,16 @@ footer a { color: inherit; }
   html { scroll-behavior: auto; }
 }
 .qnote { font-size: 13px; line-height: 1.7; color: var(--sub); margin-top: 8px; }
+.over { background: var(--navy); color: #fff; text-align: center; padding: 14px 18px; font-size: 15px; line-height: 1.8; }
+.over b { display: block; font-size: 17px; }
+.over a { color: #fff; }
 .askp { text-align: center; margin: 24px 0 0; font-size: 14px; color: var(--sub); }
 .askp a { display: block; width: fit-content; margin: 10px auto 0; padding: 12px 32px; border: 1.5px solid var(--navy); border-radius: 999px; background: #fff; color: var(--navy); font-size: 15px; font-weight: 700; text-decoration: none; }
 </style>
 </head>
 <body>
 
+<div class="over" id="over" hidden></div>
 <header class="hero" id="top">
   <div class="wrap">
     <div class="pagelabel r">TUBCホームゲーム 特設ページ</div>
@@ -336,8 +346,8 @@ footer a { color: inherit; }
           <li><b>3つの記事を順に見る</b><span>パーテーションに貼られた新聞記事と解説を、順番に見ていきます。</span></li>
           <li><b>クイズ3問に答える</b><span>それぞれの記事から1問ずつ出題します。</span></li>
           <li><b>答え合わせ</b><span>コースの最後に、クイズの答えとアンケートのQRコードがあります。</span></li>
-          <li><b>アンケートに答える</b><span>日刊工業新聞に関するアンケートです。スマホをお持ちでない方や、つながらない方は、紙の用紙でも答えられます。小さなお子さまで答えるのが難しい場合は、答えなくて大丈夫です。</span></li>
-          <li><b>スクイーズ作りの整理券を受け取る（中学生以下）</b><span>アンケートの回答済み画面（または記入した用紙）を係に見せると、スクイーズ作りつきの整理券をお渡しします。</span></li>
+          <li><b>アンケートに答える</b><span>日刊工業新聞に関するアンケートです。スマホをお持ちでない方や、つながらない方は、紙の用紙でも答えられます。小さなお子さまの分は、保護者の方が代わりに答えても、答えなくても大丈夫です。</span></li>
+          <li><b>スクイーズ作りの整理券を受け取る（中学生以下）</b><span>アンケートの回答済み画面（または記入した用紙）を係に見せると、スクイーズ作りつきの整理券をお渡しします。答えるのが難しい小さなお子さまにも、ご希望があればお渡しします。</span></li>
         </ol>
       </div>
       <div class="flowbox p rv" id="flow-photo">
@@ -362,7 +372,7 @@ footer a { color: inherit; }
     </div>
     <div class="caution rv">
       <b>整理券についてのご注意</b>
-      整理券は、体験をお約束するものではありません。体験するには、開催時間内（12:00〜16:40ごろ）に並んでいただく必要があります。混み具合や通信の状況などにより、体験いただけない場合があります。
+      整理券は、体験をお約束するものではありません。体験するには、開催時間内（12:00〜16:40ごろ）に並んでいただく必要があります。混み具合や通信の状況などにより、体験いただけない場合があります。<br>会場のほかの企画（ユナイトランドなど）で配られる整理券とは、別のものです。
     </div>
   </section>
 
@@ -371,10 +381,10 @@ footer a { color: inherit; }
     <div class="faq rv" id="faqList">
       <details><summary>参加するには何が必要ですか？</summary><div class="ans"><div>体験コーナーは有明アリーナの中にあるため、1月24日（日）の試合のチケットが必要です。チケットは<a href="https://tubc.tokyo/game_lp_20270123_20270124_1/" target="_blank" rel="noopener">TUBC公式の試合ページ</a>からお求めください。</div></div></details>
       <details><summary>参加費はかかりますか？</summary><div class="ans"><div>体験への参加は無料です（入場には試合のチケットが必要です）。</div></div></details>
-      <details><summary>スクイーズ作りに参加するには？</summary><div class="ans"><div>「クイズでダンク！」でクイズに答え、アンケートに答えたあと、回答済み画面（または記入した用紙）を係に見せてください。中学生以下のお子さまに、スクイーズ作りつきの整理券をお渡しします（先着250名）。整理券の番号順にお呼びします。</div></div></details>
+      <details><summary>スクイーズ作りに参加するには？</summary><div class="ans"><div>「クイズでダンク！」でクイズに答え、アンケートに答えたあと、回答済み画面（または記入した用紙）を係に見せてください。中学生以下のお子さまに、スクイーズ作りつきの整理券をお渡しします（先着250名）。アンケートに答えるのが難しい小さなお子さまにも、ご希望があればお渡しします。整理券の番号順にお呼びします。</div></div></details>
       <details><summary>記念号外フォトの整理券は、誰でももらえますか？</summary><div class="ans"><div>はい（整理券の見本は<a href="#tickets">こちら</a>）。ブースの近くにいらした方全員にお配りします。クイズの前でも後でも参加できます。撮影は、整理券の番号に関係なく並んだ順です。整理券は多めに用意していますが、予想以上に混み合った場合は、なくなりしだい配布を終了します。</div></div></details>
       <details><summary>整理券があれば必ず体験できますか？</summary><div class="ans"><div>整理券は、体験をお約束するものではありません。開催時間内（12:00〜16:40ごろ）に並んでいただく必要があり、混み具合や通信の状況などにより、体験いただけない場合があります。</div></div></details>
-      <details><summary>アンケートには必ず答える必要がありますか？</summary><div class="ans"><div>クイズのあと、みなさまにご協力をお願いしています（スクイーズ作りの整理券を受け取るには回答が必要です）。小さなお子さまで答えるのが難しい場合は、答えなくて大丈夫です。スマホをお持ちでない方や、つながらない方には紙の用紙もご用意しています。</div></div></details>
+      <details><summary>アンケートには必ず答える必要がありますか？</summary><div class="ans"><div>クイズのあと、みなさまにご協力をお願いしています。スクイーズ作りの整理券は、アンケートに答えた中学生以下のお子さまにお渡しします。小さなお子さまの分は、保護者の方が代わりに答えても大丈夫です。答えるのが難しい場合も、ご希望があればお渡しします。スマホをお持ちでない方や、つながらない方には紙の用紙もご用意しています。</div></div></details>
       <details><summary>記念号外フォトは何人まで一緒に写れますか？</summary><div class="ans"><div>おひとりでも、ご家族やお友だちと一緒でも撮影できます。整理券1枚で号外1枚です。グループで撮るときは、代表の方の整理券1枚で大丈夫です。</div></div></details>
       <details><summary>スマホを持っていなくても参加できますか？</summary><div class="ans"><div>はい。記念号外フォトの手続きは、ブースの係がお手伝いします（写真の受け取りには、スマホなどが必要です）。クイズのあとのアンケートは、紙の用紙でも答えられます。</div></div></details>
       <details><summary>写真はいつまで受け取れますか？</summary><div class="ans"><div>1月31日（日）23:59までです。期限を過ぎると、写真とPDFは削除されます。</div></div></details>
@@ -392,6 +402,16 @@ footer a { color: inherit; }
 </footer>
 
 <script>
+// 開催が終わったら、いちばん上にお知らせを出す（1/24 17:00 から。受け取り期限のあとは文を変える）
+(() => {
+  const t = Date.now(), end = Date.parse('2027-01-24T17:00:00+09:00'), lim = Date.parse('2027-02-01T00:00:00+09:00');
+  if (t < end) return;
+  const el = document.getElementById('over');
+  el.innerHTML = '<b>開催は終了しました</b>たくさんのご来場、ありがとうございました。<br>' + (t < lim
+    ? '記念号外フォトの写真は、1月31日（日）23:59まで、整理券のQRコードから受け取れます。<br>お困りのときは、<a href="contact.html">お問い合わせ</a>へ。'
+    : '記念号外フォトの写真の受け取り期間は終了しました。');
+  el.hidden = false;
+})();
 (() => {
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const io = new IntersectionObserver(es => es.forEach(e => {
