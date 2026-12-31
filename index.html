@@ -120,6 +120,22 @@ h1 .ln { display: block; white-space: nowrap; }
 .corner .more { display: inline-flex; gap: 6px; margin-top: 14px; font-size: 13.5px; font-weight: 700; color: var(--navy); text-decoration: none; }
 .corner .more:hover { text-decoration: underline; text-underline-offset: 4px; }
 
+/* ---- 記念号外フォトの完成イメージと動画 */
+.demo { margin-top: 16px; background: #fff; border: 1px solid var(--line); border-top: 6px solid var(--p); border-radius: 14px; padding: 20px 20px 22px; scroll-margin-top: 60px; }
+.demo h3 { margin: 0 0 4px; font-size: 18px; color: var(--navy); }
+.demo > p { margin: 0 0 16px; font-size: 14px; color: var(--sub); }
+.dgrid { display: grid; gap: 28px; }
+.dgrid h4 { margin: 0 0 10px; font-size: 15px; color: var(--navy); }
+.paper { display: block; width: 100%; max-width: 420px; margin: 0 auto; padding: 0; border: 1px solid var(--line); background: #fff; box-shadow: 0 4px 16px rgba(18,48,107,.14); }
+.paper img { display: block; width: 100%; height: auto; }
+.pick { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; max-width: 420px; margin: 0 auto 12px; }
+.pick button { font: inherit; font-size: 12.5px; font-weight: 700; line-height: 1.5; color: var(--navy); background: #fff; border: 1.5px solid var(--line); border-radius: 8px; padding: 8px 6px; cursor: pointer; }
+.pick button[aria-pressed="true"] { border-color: var(--p); background: var(--p-bg); }
+.dcap { margin: 10px auto 0; max-width: 420px; font-size: 12.5px; line-height: 1.7; color: var(--sub); }
+.dcap.top { margin: -4px auto 10px; }
+.dcap a { color: var(--blue); font-weight: 700; }
+.movie { display: block; width: 100%; max-width: 270px; margin: 0 auto; aspect-ratio: 9 / 16; border-radius: 12px; border: 1px solid var(--line); background: #e9f4fd; }
+
 /* ---- 参加の流れ */
 .flow { display: grid; gap: 16px; }
 .flowbox { background: #fff; border-radius: 14px; padding: 18px 20px 8px; border: 1px solid var(--line); }
@@ -198,6 +214,9 @@ footer a { color: inherit; }
   .corner .ic { float: none; display: block; width: 72px; height: 72px; margin: 0 0 14px; }
   .corner .name { font-size: 20px; white-space: nowrap; }
   .flow { grid-template-columns: 1fr 1fr; }
+  .demo { padding: 26px 32px 30px; }
+  .dgrid { grid-template-columns: 1.15fr 1fr; gap: 36px; }
+  .movie { max-width: 340px; }
   .flowbox.wide { grid-column: 1 / -1; }
   .tgrid { grid-template-columns: 1fr 1fr; }
 }
@@ -309,6 +328,7 @@ footer a { color: inherit; }
         <div class="catch r">あなたが新聞の一面に！<br>世界にひとつの「記念号外」</div>
         <p>見出しと背景を選んで撮影すると、新聞「号外」の一面風の記念写真ができあがります。写真とPDFはスマホで受け取れます。クイズの前でも後でも参加できます。</p>
         <div class="tags"><span class="tag">どなたでも</span><span class="tag">何人でもOK</span></div>
+        <a class="more" href="#sample">完成イメージ・動画 <span aria-hidden="true">↓</span></a><br>
         <a class="more" href="#flow-photo">参加の流れ <span aria-hidden="true">↓</span></a>
       </article>
       <article class="corner s rv">
@@ -320,6 +340,24 @@ footer a { color: inherit; }
         <div class="tags"><span class="tag">中学生以下</span><span class="tag hot">先着250名限定</span></div>
         <a class="more" href="#flow-squeeze">参加の流れ <span aria-hidden="true">↓</span></a>
       </article>
+    </div>
+    <div class="demo rv" id="sample">
+      <h3 class="r">記念号外フォトの完成イメージ</h3>
+      <p>4つの見出しと10種類の背景から選べます。見出しによって、記事の内容も変わります。</p>
+      <div class="dgrid">
+        <div>
+          <h4 class="r">できあがりの見本</h4>
+          <p class="dcap top">見出しを押すと、紙面が切りかわります。</p>
+          <div class="pick" id="pick"><button type="button" data-i="1" aria-pressed="false">未来の発明王、<br>有明に現る</button><button type="button" data-i="2" aria-pressed="false">世紀の大発見、<br>ここから始まる</button><button type="button" data-i="3" aria-pressed="true">最高の笑顔、<br>有明で輝く</button><button type="button" data-i="4" aria-pressed="false">きょうの一枚、<br>一生の宝物</button></div>
+          <a class="paper" id="paper" href="gogai_3.webp" target="_blank" rel="noopener"><img id="paperImg" src="gogai_3_s.webp" width="760" height="1075" loading="lazy" alt="記念号外の見本。見出しは「最高の笑顔、有明で輝く」。写真の部分に、撮影した写真が入る"></a>
+          <p class="dcap">画像を押すと、大きく見られます。写真の人物はイラストです。実際には、撮影したみなさんの写真が入ります。</p>
+        </div>
+        <div>
+          <h4 class="r">撮影の流れ（動画・約40秒）</h4>
+          <video class="movie" controls playsinline preload="none" poster="https://tusms.github.io/gogai/howto.jpg" src="https://tusms.github.io/gogai/howto.mp4"></video>
+          <p class="dcap">整理券のQRを読み取ってから、写真を受け取るまでの流れです。音が出ます。</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -458,6 +496,18 @@ document.querySelectorAll('.tk .flipbtn').forEach(b => b.addEventListener('click
   const f = b.closest('.tk'); const on = f.classList.toggle('back');
   b.setAttribute('aria-pressed', on); b.querySelector('.lbl').textContent = on ? '表面を見る' : '裏面を見る';
 }));
+</script>
+<script>
+// 記念号外の見本：見出しを押すと切りかえる
+(() => {
+  const a = document.getElementById('paper'), im = document.getElementById('paperImg'), bs = [...document.querySelectorAll('#pick button')];
+  bs.forEach(b => b.addEventListener('click', () => {
+    const i = b.dataset.i;
+    bs.forEach(x => x.setAttribute('aria-pressed', x === b));
+    a.href = `gogai_${i}.webp`; im.src = `gogai_${i}_s.webp`;
+    im.alt = `記念号外の見本。見出しは「${b.textContent}」。写真の部分に、撮影した写真が入る`;
+  }));
+})();
 </script>
 </body>
 </html>
